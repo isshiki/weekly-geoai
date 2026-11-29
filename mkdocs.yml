@@ -88,6 +88,7 @@ nav:
         - 地域別最多カテゴリ地図の読み方: atlas/methods/regional-winner-maps.md
       - データ作成・変換と現地調査:
         - 画像からGIS情報を作る解析と検証: atlas/methods/imagery-to-gis.md
+        - 店舗データの名寄せ: atlas/methods/poi-record-linkage.md
         - CADからGeoPackageへの変換と検証: atlas/methods/cad-to-geopackage.md
         - 街歩きによるバリア情報マッピング: atlas/methods/barrier-information-mapping.md
         - 手描き地図の座標校正と表示: atlas/methods/illustrated-map-coordinates.md
@@ -137,6 +138,7 @@ nav:
         - JupyterGIS: atlas/tools/jupytergis.md
         - GIS CloudのAIによる現場調査支援: atlas/tools/gis-cloud.md
         - Vespucci：AndroidでOSMを編集: atlas/tools/vespucci.md
+        - ArcGIS Experience Builder: atlas/tools/arcgis-experience-builder.md
         - ArcGIS StoryMaps: atlas/tools/arcgis-storymaps.md
         - ArcGIS Vector Tile Style Editor: atlas/tools/arcgis-vector-tile-style-editor.md
       - Web地図をコードで作る:
@@ -259,6 +261,7 @@ nav:
       - 年の一覧: updates/2026/index.md
       - 11月:
         - 月の一覧: updates/2026/11/index.md
+        - 11月28日: updates/2026-11-28.md
         - 11月27日: updates/2026-11-27.md
         - 11月26日: updates/2026-11-26.md
         - 11月25日: updates/2026-11-25.md

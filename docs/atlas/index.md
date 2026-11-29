@@ -122,6 +122,7 @@ updated: 2026-11-13
 ### データ作成・変換と現地調査
 
 - [画像からGIS情報を作る解析と検証](methods/imagery-to-gis.md)
+- [店舗データの名寄せ](methods/poi-record-linkage.md)
 - [CADからGeoPackageへの変換と検証](methods/cad-to-geopackage.md)
 - [街歩きによるバリア情報マッピング](methods/barrier-information-mapping.md)
 - [手描き地図の座標校正と表示](methods/illustrated-map-coordinates.md)
@@ -185,6 +186,7 @@ updated: 2026-11-13
 - [JupyterGIS](tools/jupytergis.md)
 - [GIS CloudのAIによる現場調査支援](tools/gis-cloud.md)
 - [Vespucci：AndroidでOSMを編集](tools/vespucci.md)
+- [ArcGIS Experience Builder](tools/arcgis-experience-builder.md)
 - [ArcGIS StoryMaps](tools/arcgis-storymaps.md)
 - [ArcGIS Vector Tile Style Editor](tools/arcgis-vector-tile-style-editor.md)
 

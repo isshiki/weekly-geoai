@@ -2,7 +2,7 @@
 layout: default
 title: 画像からGIS情報を作る解析と検証
 category: methods
-updated: 2026-11-23
+updated: 2026-11-29
 ---
 
 # 画像からGIS情報を作る解析と検証
@@ -57,6 +57,12 @@ updated: 2026-11-23
 | ArcGIS Online | インフラ管理を利用者が担わない画像公開・解析 |
 
 150以上のラスター関数を用意し、補正・植生指数・地形・変化検出などを組み合わせてテンプレートにできると説明する。深層学習で建物・道路・樹木などを抽出した後は、サンプル確認と精度評価を経て利用する。ArcPy・ArcGIS API for Python・REST APIによる自動化と、結果の品質検証は別に設計する。
+
+## QGISで検出を始める前に
+
+QGISで画像から車や樹木を探す場合、使うモデルと動かす場所を先に決める。TerraLabの解説は、DeepnessでONNX形式の学習済みモデルを端末内で動かす方法、GeoAIでモデル利用や学習を行う方法、自社クラウド検出を紹介している。端末内のモデル実行と、画像を外部へ送るサービス利用では、必要な計算環境・利用条件が違う。
+
+細かな対象を探すには、画像にその形が十分な画素数で写っている必要がある。AIへの指示を詳しくしても、粗い画像から失われた形を実測情報として取り戻せるわけではない。この紹介は製品提供元による解説で、3方式を同じ条件で比較した精度順位ではない。
 
 ## データ取得の前提を読む
 
@@ -122,3 +128,4 @@ Esriのオーク分布の例では、425バンドのAVIRIS画像から現地51�
 - [ArcGIS Linear Referencing：2026年11月更新](https://www.esri.com/arcgis-blog/products/arcgis-pro/data-management/whats-new-arcgis-linear-referencing-nov-2026)（2026-11-20本文確認）
 - [Taking Hyperspectral Image Analysis to the Web](https://www.esri.com/arcgis-blog/products/arcgis-pro/imagery/hyperspectral-analysis-in-web)（2026-11-20公開、2026-11-22本文確認。再解析なし）
 - [Esri：Image Analyst 3.8のGeoAI更新](https://www.esri.com/arcgis-blog/products/arcgis-pro/geoai/whats-new-for-geoai-in-the-arcgis-pro-3-8-image-analyst-extension)（2026-11-19公開、2026-11-23本文確認。操作未検証）
+- [TerraLab：Detect Objects Using Deep Learning in QGIS](https://terra-lab.ai/blog/detect-objects-deep-learning-qgis)（2026-11-27公開、2026-11-29本文確認。導入・精度試験なし）
