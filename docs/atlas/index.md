@@ -336,3 +336,4 @@ updated: 2026-11-13
 ### 防災・地形
 
 - [SlopeScout：住所から地形リスクを確認する](cases/slopescout-terrain-risk.md)
+- [SAWA：沢沿いの土地の調査候補を絞る](cases/sawa-terrain-land-screening.md)

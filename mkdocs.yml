@@ -255,12 +255,14 @@ nav:
         - 紅葉時期の変化と空間補間: atlas/cases/maple-phenology.md
       - 防災・地形:
         - SlopeScout：住所から地形リスクを確認する: atlas/cases/slopescout-terrain-risk.md
+        - SAWA：沢沿いの土地の調査候補を絞る: atlas/cases/sawa-terrain-land-screening.md
   - 更新履歴:
     - 一覧: updates/index.md
     - 2026年:
       - 年の一覧: updates/2026/index.md
       - 11月:
         - 月の一覧: updates/2026/11/index.md
+        - 11月29日: updates/2026-11-29.md
         - 11月28日: updates/2026-11-28.md
         - 11月27日: updates/2026-11-27.md
         - 11月26日: updates/2026-11-26.md
