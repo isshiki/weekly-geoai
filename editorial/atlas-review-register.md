@@ -172,7 +172,7 @@
 | [OpenLayers](../docs/atlas/tools/openlayers.md) | 2026-10-05 | 2026-10-05 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [OpenPOI API](../docs/atlas/tools/openpoi-api.md) | 2026-10-02 | 2026-10-02 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [Outscraper：事業者情報の補完](../docs/atlas/tools/outscraper.md) | 2026-11-01 | 未抽出 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
-| [Overture Maps API](../docs/atlas/tools/overture-maps-api.md) | 2026-10-14 | 2026-10-14 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
+| [Overture Maps API](../docs/atlas/tools/overture-maps-api.md) | 2026-12-01 | 2026-10-14 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／本文に未確認等の記載あり：API呼び出し、照合精度、日本の個別店舗の営業時間は未検証 | 未記録 |
 | [pandas](../docs/atlas/tools/pandas.md) | 2026-09-19 | 2026-09-19 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [PASSER-MARKETING](../docs/atlas/tools/passer-marketing.md) | 2026-09-16 | 2026-09-16 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [Planet AI app](../docs/atlas/tools/planet-ai-app.md) | 2026-11-07 | 未抽出 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／本文に未確認等の記載あり：Atlasでは日本での検索精度、利用上限、各機能の実動作は未検証である | 未記録 |
@@ -191,7 +191,7 @@
 | [TomTom Orbis APIs](../docs/atlas/tools/tomtom-orbis.md) | 2026-09-19 | 2026-09-19 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [TorchGeo](../docs/atlas/tools/torchgeo.md) | 2026-09-30 | 2026-09-30 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [海しるAPI](../docs/atlas/tools/umishiru-api.md) | 2026-10-09 | 2026-10-09 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
-| [Valhalla](../docs/atlas/tools/valhalla.md) | 2026-09-20 | 2026-09-20 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
+| [Valhalla](../docs/atlas/tools/valhalla.md) | 2026-12-01 | 2026-09-20 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [Vespucci：AndroidでOpenStreetMapを編集する](../docs/atlas/tools/vespucci.md) | 2026-10-18 | 2026-10-18 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [Wherobots Waldo](../docs/atlas/tools/wherobots-waldo.md) | 2026-11-27 | 未抽出 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [yuiseki の GeoAI 研究所](../docs/atlas/tools/yuiseki-geoai-lab.md) | 2026-11-01 | 2026-11-01 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／本文に未確認等の記載あり：公開日は未確認で、以下は確認時点の一覧である | 未記録 |
