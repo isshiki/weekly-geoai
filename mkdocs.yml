@@ -132,6 +132,7 @@ nav:
         - にぎわいの地形図と駅Tier表: atlas/tools/poi-density-terrain.md
         - Kodawari: atlas/tools/kodawari.md
       - 地図を作成・共有する:
+        - QGIS: atlas/tools/qgis.md
         - GeoLibre: atlas/tools/geolibre.md
         - RustGIS: atlas/tools/rustgis.md
         - Felt: atlas/tools/felt.md
@@ -145,6 +146,7 @@ nav:
         - MapLibre GL JS: atlas/tools/maplibre-gl-js.md
         - MapLibre Native: atlas/tools/maplibre-native.md
         - MachGL: atlas/tools/machgl.md
+        - Early Layers: atlas/tools/early-layers.md
         - OpenLayers: atlas/tools/openlayers.md
         - anymap-ts: atlas/tools/anymap-ts.md
         - Cesium: atlas/tools/cesium.md
@@ -167,6 +169,7 @@ nav:
         - geoparquet-io: atlas/tools/geoparquet-io.md
         - ArcGIS API for Python: atlas/tools/arcgis-api-python.md
       - 画像解析・機械学習:
+        - NVIDIA GeoNeMo: atlas/tools/nvidia-geonemo.md
         - TorchGeo: atlas/tools/torchgeo.md
         - geo-eval-harness: atlas/tools/geo-eval-harness.md
         - SateAIs: atlas/tools/sateais.md
@@ -262,6 +265,7 @@ nav:
       - 年の一覧: updates/2026/index.md
       - 12月:
         - 月の一覧: updates/2026/12/index.md
+        - 12月2日: updates/2026-12-02.md
         - 12月1日: updates/2026-12-01.md
       - 11月:
         - 月の一覧: updates/2026/11/index.md

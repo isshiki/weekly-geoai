@@ -2,7 +2,7 @@
 layout: default
 title: ArcGIS StoryMaps
 category: tools
-updated: 2026-11-03
+updated: 2026-12-02
 ---
 
 # ArcGIS StoryMaps
@@ -41,6 +41,12 @@ Esriの学習例は、謎解きに合わせて地図のレイヤーを重ね、�
 
 これは教材の制作例であり、学習効果を比較実験した報告ではない。架空の物語と実際の地域情報を区別し、答えの根拠を地図から確認できる構成にする。この使い方に生成AIは必須ではない。
 
+## 訪問写真を地域の歴史につなぐ
+
+ESRIジャパンの山梨県廃線MAPは、大月～勝沼間の旧線跡を、訪問写真と位置情報でたどるマップツアーである。営業中の鉄道路線全体が廃止されたという話ではなく、トンネルやスイッチバックなど、使われなくなった部分と再利用の姿を伝えている。
+
+旧トンネルがワイン熟成施設に変わった例のように、「どこにあるか」と「そこで何が変わったか」を組み合わせると、写真だけでは伝えにくい地域の文脈を示せる。紹介本文を確認し、埋め込み地図の操作や現地の立ち入り条件は未確認。経路案内として使う場合は現地の案内を別途確認する。
+
 ## 出典
 
 - [Beef up your map tours with custom basemaps](https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/beef-up-your-map-tours-with-custom-basemaps)（2026-09-17確認）
@@ -49,3 +55,5 @@ Esriの学習例は、謎解きに合わせて地図のレイヤーを重ね、�
 - [Your guide to entering the 2026 ArcGIS StoryMaps competition](https://www.esri.com/arcgis-blog/products/story-maps/constituent-engagement/arcgis-storymaps-competition-criteria)（2026-10-14確認）
 
 - [Esri：Gamifying GIS: Injecting fun into geographic learning](https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/gamifying-gis-injecting-fun-into-geographic-learning)（2026-11-02公開、2026-11-03本文確認）
+
+- [ESRIジャパン：山梨県廃線MAP](https://blog.esrij.com/archives/73120)（2026-12-02本文確認）

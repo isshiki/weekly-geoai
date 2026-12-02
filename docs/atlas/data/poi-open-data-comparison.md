@@ -201,6 +201,12 @@ EsriのArcGIS Placesは170カ国以上を対象とするが、2026年11月更新
 
 [EsriのFoursquareデータ説明](https://doc.esri.com/en/arcgis-data/latest/arcgis-places/foursquare.html)（2026-12-02本文確認。日本の個別POIの鮮度やAPI応答は未検証）
 
+## 互換形式とデータの出所を区別する
+
+サービス名にOvertureが含まれていても、取得元がOvertureとは限らない。Apifyの第三者製「Overture Maps Global POI & Places Scraper」は、READMEでOSMのOverpassから取得し、Overture Places互換のJSONへ整えると説明している。位置検索にはNominatimやPhotonも使う。
+
+互換形式に変えても、元データの更新時点・欠損・利用条件がOvertureと同じになるわけではない。出力の `dataLicense` に複数の名称が併記されていることだけで再利用条件を判断せず、取得元と適用条件を確認する。2026年12月2日時点で料金の冒頭説明とREADME表にも食い違いがあるため、Atlasでは料金を確定しない。ツールは未実行。
+
 ## 関連項目
 
 - [4店舗の空間結合演習](../guides/spatial-join-exercise.md)：店舗ID、対応行数、区域別件数の違いを小例で確かめる。
@@ -247,3 +253,5 @@ EsriのArcGIS Placesは170カ国以上を対象とするが、2026年11月更新
 - [Foursquare：November 2026更新](https://docs.foursquare.com/data-products/docs/fsq-os-places-release-notes)（2026-11-18、11月節のカテゴリ整理・住所補完・標本評価を確認）
 - [Open Places API：Overture 10月版比較](https://openplacesapi.com/blog/overture-release-digest-october-2026)（2026-11-12公開、2026-11-18本文確認。独自の集計条件による分析）
 - [Mapricot：A third of Overture places we checked had closed](https://mapricot.com/blog/overture-places-closed/)（2026-11-21公開、2026-11-29本文確認。再集計未実施）
+
+- [Apify：当該ツールのREADME](https://apify.com/kaitoeasyapi/overture-maps-global-poi-places-scraper)（2026-12-02確認。Overture公式製品ではない）

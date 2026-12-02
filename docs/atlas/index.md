@@ -180,6 +180,7 @@ updated: 2026-11-13
 
 ### 地図を作成・共有する
 
+- [QGIS](tools/qgis.md)
 - [GeoLibre](tools/geolibre.md)
 - [RustGIS](tools/rustgis.md)
 - [Felt](tools/felt.md)
@@ -195,6 +196,7 @@ updated: 2026-11-13
 - [MapLibre GL JS](tools/maplibre-gl-js.md)
 - [MapLibre Native](tools/maplibre-native.md)
 - [MachGL](tools/machgl.md)
+- [Early Layers](tools/early-layers.md)
 - [OpenLayers](tools/openlayers.md)
 - [anymap-ts](tools/anymap-ts.md)
 - [Cesium](tools/cesium.md)
@@ -221,6 +223,7 @@ updated: 2026-11-13
 
 ### 画像解析・機械学習
 
+- [NVIDIA GeoNeMo](tools/nvidia-geonemo.md)
 - [TorchGeo](tools/torchgeo.md)
 - [geo-eval-harness](tools/geo-eval-harness.md)
 - [SateAIs](tools/sateais.md)

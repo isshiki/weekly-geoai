@@ -2,7 +2,7 @@
 layout: default
 title: Portolan
 category: data
-updated: 2026-09-27
+updated: 2026-12-02
 ---
 
 # Portolan
@@ -75,6 +75,14 @@ Kohei Haraの「Portolan Catalog Builder for QGIS」は、QGISに読み込んだ
 
 2026年9月27日確認時点でREADMEは0.2.0を案内するが、変更履歴ではUnreleased表記であり、正式な公開日は確認していない。公式QGISプラグインリポジトリでは未承認で、初期動作確認環境はWindows x64／QGIS 3.44.13である。GeoParquet対応GDALとPyArrowが必要で、Z/M・曲線・混在型・日付変更線を横断するデータなどは対象外。ラスターやクラウドへのアップロードも現段階の対象外である。
 
+## 既存GISを使い続けながら配信を移す
+
+CARTOのSourcesは、ArcGISのサービス、PostGIS、CKAN等からPortolanカタログへデータを同期する。SDI ServeはそのカタログをEsri GeoServices REST、OGC API、STAC APIで公開する。利用者が使うArcGISやQGISを一斉に変更せず、保存・配信の仕組みを段階的に移す構成である。
+
+Portolanのオープンなカタログ仕様と、CARTOが提供する同期・配信サービスは別のもの。Portolan形式で置いたファイルだけで、これらのAPIが自動的に提供されるわけではない。
+
+公式記事のフィンランド等高線の例は12.4GB・約520万本を対象とし、形状を返さない標高条件の問い合わせで標高列3.9MBを読んだ。初回9秒、キャッシュ後1秒未満という提供元の測定であり、全形状の転送や描画を同じ速度で行えるという意味ではない。Atlasでは再測定していない。
+
 ## 関連項目
 
 - [geoparquet-io](../tools/geoparquet-io.md)
@@ -96,3 +104,5 @@ Kohei Haraの「Portolan Catalog Builder for QGIS」は、QGISに読み込んだ
 - [Portolan Catalog Builder README](https://github.com/hrko9gis/portolan-catalog-builder/blob/main/README.md)（2026-09-27確認）
 - [日本語利用手順](https://github.com/hrko9gis/portolan-catalog-builder/blob/main/docs/user-guide-ja.md)（2026-09-27確認）
 - [変更履歴](https://github.com/hrko9gis/portolan-catalog-builder/blob/main/CHANGELOG.md)（2026-09-27確認）
+
+- [CARTO：Stop exporting. Start serving.](https://carto.com/blog/stop-exporting-start-serving/)（2026-12-02本文確認）

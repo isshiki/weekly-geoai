@@ -2,7 +2,7 @@
 layout: default
 title: AIが扱いやすい地理空間開発環境
 category: methods
-updated: 2026-11-27
+updated: 2026-12-02
 ---
 
 # AIが扱いやすい地理空間開発環境
@@ -106,6 +106,12 @@ ArcGIS Maps SDK for JavaScript 5.2の紹介は、AIが読みやすいMarkdown資
 
 資料を読めるだけでは、組織の地図やデータを操作する権限は得られない。AIコンポーネントはベータで、対応する組織設定や認証が必要。SDKの旧ウィジェット・ViewModelからの移行も別途確認する。ここでは公式説明を確認し、アプリへの組み込みは試していない。
 
+## ArcGIS Pro拡張の開発ルールをAIへ渡す
+
+Esriのarcgis-pro-sdk-copilotは、ArcGIS Pro SDK for .NET向けの指示・エージェント・スキルをまとめた公式リポジトリである。Pro 3.8向けに、SDK固有のスレッド・非同期処理や推奨APIをコード生成・レビューへ反映する。
+
+既存の `.github` がある場合は指示を統合し、丸ごと置き換えない。プラグイン導入と指示ファイルの配置も区別されている。これは拡張機能を作る開発者向けの支援で、QGIS等を会話で操作するGISエージェントとは役割が異なる。READMEを確認し、生成コードのビルドや実行は未検証。
+
 ## 関連項目
 
 - [Location AI](../concepts/location-ai.md)
@@ -153,3 +159,5 @@ GeoSpark（PyPI名geospark-ai）は、LLMから距離・包含・交差・座標
 
 - [PFN：ゼンリングループとの業務資本提携](https://www.preferred.jp/ja/news/pr20261029)（2026-10-30確認）
 - [ESRIジャパン：ArcGIS Maps SDK for JavaScript 5.2](https://blog.esrij.com/archives/73077)（2026-11-27本文確認）
+
+- [Esri公式リポジトリ](https://github.com/Esri/arcgis-pro-sdk-copilot)（2026-12-02確認）
