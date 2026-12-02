@@ -2,7 +2,7 @@
 layout: default
 title: POIオープンデータの比較と地域特徴量
 category: data
-updated: 2026-11-29
+updated: 2026-12-02
 ---
 
 # POIオープンデータの比較と地域特徴量
@@ -192,6 +192,14 @@ GISuserの2026年10月3日解説は、POIを収集した後の名寄せ、住所
 [MAUPの図解](../concepts/maup.md)では、範囲変更と対象駅の選び直し・学習の初期値変更を区別する。
 
 人の利用や行動を説明する場合は、[UGCoPの駅周辺の例](../concepts/ugcop.md#poi-example)で、起点・営業時間・実際の利用との違いも確認する。
+
+## 加工サービスの公開日と元データの時点を分ける
+
+EsriのArcGIS Placesは170カ国以上を対象とするが、2026年11月更新版のFoursquare由来データは2025年9月時点のOpen Sourceデータを使うと公式資料に記載されている。新しい製品更新日が、全店舗の直近の営業確認を意味するわけではない。
+
+また、Business AnalystとPlacesサービスでは取得可能な属性が異なる。例えば電話番号やWebサイトは、参照した表ではPlaces側の提供項目である。元データがオープンでも、加工後のArcGIS製品・サービスはライセンスに従う。用途に必要な列、欠損、データの時点と契約条件を確認してから選ぶ。
+
+[EsriのFoursquareデータ説明](https://doc.esri.com/en/arcgis-data/latest/arcgis-places/foursquare.html)（2026-12-02本文確認。日本の個別POIの鮮度やAPI応答は未検証）
 
 ## 関連項目
 

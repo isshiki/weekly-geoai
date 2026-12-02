@@ -260,6 +260,9 @@ nav:
     - 一覧: updates/index.md
     - 2026年:
       - 年の一覧: updates/2026/index.md
+      - 12月:
+        - 月の一覧: updates/2026/12/index.md
+        - 12月1日: updates/2026-12-01.md
       - 11月:
         - 月の一覧: updates/2026/11/index.md
         - 11月30日: updates/2026-11-30.md

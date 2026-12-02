@@ -2,7 +2,7 @@
 layout: default
 title: Cloud Native Geospatial
 category: concepts
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # Cloud Native Geospatial
@@ -59,6 +59,16 @@ CRS（座標参照系）を列に持ち、行をまとめた行グループの�
 不特定多数へ配布し、古い読み手との互換性を優先する場合、CNGは引き続きGeoParquet 1.1とbbox covering列を勧めている。自分の分析環境で2.0を試すことと、配布形式を一斉に変更することは分けて判断する。
 
 [CNGの正式公開記事](https://cloudnativegeo.org/blog/2026/11/geoparquet-2-0-released/)を2026-11-26に本文確認。対応表は同記事の整理であり、各環境での読み書き・性能は未検証。COGPのv2.0.0とは別の仕様・版番号である。
+
+### 読む列を減らす効果と2.0の検証を分ける
+
+国土数値情報の関東地方の行政区域10,828地物を比較した記事では、GeoJSONから全列を読む中央値が2.210秒、GeoParquet 1.1が110.3ミリ秒だった。属性2列だけでは2.205秒と2.7ミリ秒で、複雑な形状を読まない効果が大きかった。自治体数ではなく地物数である。
+
+同じWindows PCでウォームアップ後に各5回計測した値で、GeoJSONはPyogrio 0.13.0／GDAL 3.12.4、GeoParquetはPyArrow 26.0.1を使う。差にはライブラリやキャッシュも影響し、ダウンロード・描画時間は含まない。配布サイズはgzip圧縮GeoJSONが11.88MB、Zstd圧縮GeoParquetが16.50MBで、サイズだけの勝敗とは異なる。
+
+2.0については、GeoPandas 1.2.0とPyArrow 26.0.1で先頭20件の書き出し・型・読み戻しを確かめた別の検証である。上の速度差を2.0の空間検索の高速化実績とは読まない。
+
+[GeoParquet入門](https://blog.masahiko.info/entry/2026/12/01/113000)（2026-12-01公開、2026-12-02本文確認。著者の実測報告で、Atlasで再実行はしていない）
 
 ### 富士山周辺の地表面温度をQGISで見る { #jaxa-earth-api }
 
