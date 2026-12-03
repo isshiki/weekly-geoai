@@ -268,6 +268,7 @@ updated: 2026-11-13
 ### AI・MCP連携
 
 - [GIS Data Agent](tools/gis-data-agent.md)
+- [HIFLD Next Explorerとブラウザー内GeoAI](tools/hifld-next-explorer.md)
 - [Wherobots Waldo](tools/wherobots-waldo.md)
 - [Mapsuke](tools/mapsuke.md)
 - [GeoAgentとOpenGeoAgent](tools/geoagent.md)

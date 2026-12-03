@@ -204,6 +204,7 @@ nav:
         - ゼンリン地図ナビ: atlas/tools/zenrin-map-navigation.md
       - AI・MCP連携:
         - GIS Data Agent: atlas/tools/gis-data-agent.md
+        - HIFLD Next Explorerとブラウザー内GeoAI: atlas/tools/hifld-next-explorer.md
         - Wherobots Waldo: atlas/tools/wherobots-waldo.md
         - Mapsuke: atlas/tools/mapsuke.md
         - GeoAgentとOpenGeoAgent: atlas/tools/geoagent.md
@@ -265,6 +266,7 @@ nav:
       - 年の一覧: updates/2026/index.md
       - 12月:
         - 月の一覧: updates/2026/12/index.md
+        - 12月3日: updates/2026-12-03.md
         - 12月2日: updates/2026-12-02.md
         - 12月1日: updates/2026-12-01.md
       - 11月:

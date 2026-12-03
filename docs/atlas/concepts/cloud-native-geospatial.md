@@ -2,7 +2,7 @@
 layout: default
 title: Cloud Native Geospatial
 category: concepts
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Cloud Native Geospatial
@@ -23,6 +23,20 @@ Cloud Native Geospatial（CNG）は、地理空間データをクラウド上で
 | 処理 | ブラウザ、GIS、クエリエンジン、分析ライブラリ | 専用サーバーを必須にせず、保存先のデータへ直接問い合わせる |
 
 この3層は固定された製品構成ではない。データの種類や用途に応じて形式と処理系を組み合わせるための整理である。STACは実データのファイル形式ではなく、データ資産を記述して探すためのカタログ仕様である。
+
+## 手元で保存する形式も用途から選ぶ
+
+公園の境界・入口・園路を保存する場合、Web表示にはGeoJSON、QGISで複数レイヤーを管理・編集する用途にはGeoPackageが候補になる。Shapefileは既存資産や納品指定への対応に使い、関連ファイル一式と属性の制約に注意する。大量の地物から必要な列を読んで分析するならGeoParquet、航空写真や標高ならGeoTIFFを検討する。
+
+形式の変換後は、位置・座標系・属性・欠損値を確認する。GeoTIFFすべてが部分取得に最適化されたCOGとは限らず、保存形式と配信方法も分けて選ぶ。[GISファイル形式の選び方](https://blog.masahiko.info/entry/2026/12/03/113000)（2026-12-03本文確認、操作未実施）。
+
+### FlatGeobufの形式とRust実装の版を分ける
+
+FlatGeobufはベクター地物をバイナリで保存し、空間索引を使った範囲取得に利用できる形式である。Rust実装の6.1.0と7.0.0は2026年12月2日付だが、ファイル形式全体の版や他言語実装の更新とは異なる。
+
+公式CHANGELOGでは、6.1.0が書き込み高速化・索引書き込みメモリー削減・不正入力の境界検査、7.0.0がHTTPクライアントの非同期部分の内製化と互換性変更を担う。7.0.0は最低Rust 1.88、edition 2024、reqwest 0.13を使い、独自HTTPクライアントの型の参照先も変わる。タグ間の差分には他言語の変更も混ざるため、差分に現れた機能をすべてRust 7.0.0の新機能とは扱わない。
+
+[版付き公式CHANGELOG](https://github.com/flatgeobuf/flatgeobuf/blob/rust-7.0.0/src/rust/CHANGELOG.md)・[6.1.0の文書](https://docs.rs/crate/flatgeobuf/6.1.0)（2026-12-03確認。速度・メモリーは未計測）。
 
 ## 目的から形式を選ぶ { #choose-format }
 
