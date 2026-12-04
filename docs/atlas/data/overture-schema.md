@@ -2,7 +2,7 @@
 layout: default
 title: Overtureのデータスキーマ
 category: data
-updated: 2026-10-07
+updated: 2026-12-04
 ---
 
 # Overtureのデータスキーマ
@@ -33,8 +33,16 @@ Pythonで実行できる独自の検証関数を書くだけでは、そのル�
 
 同記事の著者は、AIに仕様を直接転記させると、許容値の脱落や根拠のない制約追加が起きたと報告する。固定した元資料を読み込んでモデルを生成する処理をAIに作らせ、再生成と差分比較で検査する方法を勧めている。生成処理自体の誤りも点検する。実装手順は出典へ案内し、ここでは仕様の正本と確認可能性を判断基準として扱う。
 
+## 検証ライブラリの更新で確認すること
+
+スキーマライブラリの版、月次データのリリース日、GeoParquetの形式バージョンは別々に管理する。2026年12月3日UTC公開の2.1.0では、PySparkのbboxの順序が`xmin, ymin, xmax, ymax`へ修正された。従来の順序を前提に位置番号で値を読むコードは見直す。
+
+行政区のsubtypeに応じてadmin_levelを必須とする制約は、JSON Schemaに既にあったものをPydantic・CLIでも検査するようになった。新しい検証で失敗する場合は、実データの変更なのか、従来見逃していた制約違反なのかを切り分ける。
+
 ## 出典
 
 - [The Overture Schema Is a Library Now](https://docs.overturemaps.org/blog/2026/09/16/schema-v2/)（2026-09-17確認）
 
 - [One Model to Generate Them All](https://docs.overturemaps.org/blog/2026/10/06/cng-workshop/)（2026-10-07確認）
+
+- [Overture Schema v2.1.0公式リリース](https://github.com/OvertureMaps/schema/releases/tag/overture-schema-v2.1.0)（2026-12-04本文確認。操作・再現実験は未実施）

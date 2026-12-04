@@ -171,6 +171,7 @@ nav:
       - 画像解析・機械学習:
         - NVIDIA GeoNeMo: atlas/tools/nvidia-geonemo.md
         - TorchGeo: atlas/tools/torchgeo.md
+        - Orfeo ToolBox（OTB）: atlas/tools/orfeo-toolbox.md
         - geo-eval-harness: atlas/tools/geo-eval-harness.md
         - SateAIs: atlas/tools/sateais.md
         - GeoAI（geoai-py）: atlas/tools/geoai-py.md
@@ -209,6 +210,7 @@ nav:
         - Mapsuke: atlas/tools/mapsuke.md
         - GeoAgentとOpenGeoAgent: atlas/tools/geoagent.md
         - Google Maps Agentic UI Toolkit: atlas/tools/google-maps-agentic-ui.md
+        - Mapbox MCP Server: atlas/tools/mapbox-mcp-server.md
         - Mapbox CLI: atlas/tools/mapbox-cli.md
         - Mapbox WebMCPによるWeb地図のAI操作: atlas/tools/mapbox-webmcp.md
         - Mapbox Figma MCP Server: atlas/tools/mapbox-figma-mcp.md
@@ -266,6 +268,7 @@ nav:
       - 年の一覧: updates/2026/index.md
       - 12月:
         - 月の一覧: updates/2026/12/index.md
+        - 12月4日: updates/2026-12-04.md
         - 12月3日: updates/2026-12-03.md
         - 12月2日: updates/2026-12-02.md
         - 12月1日: updates/2026-12-01.md

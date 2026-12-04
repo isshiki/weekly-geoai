@@ -2,7 +2,7 @@
 layout: default
 title: Overture Maps API
 category: tools
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 # Overture Maps API
@@ -37,6 +37,13 @@ Placesでは位置と半径、国、カテゴリ、ブランド、名称、営�
 
 [提供元の営業時間追加記事](https://www.overturemapsapi.com/blog/2026/11/27/opening-hours-on-overture-places)を2026-12-01に確認。API呼び出し、照合精度、日本の個別店舗の営業時間は未検証。
 
+## 別提供者のAPIを混同しない
+
+API.marketのayatskovによる周辺施設APIもOvertureを使うが、このページのThatAPICompanyによるサービスやOverture公式配布とは別である。API名が似ていても、提供者・収録時点・追加属性・料金条件をそれぞれ確認する。
+
+2026年11月30日のAPI.market記事は最大10kmの検索、カテゴリの部分一致、総件数と最大5,000件の取得上限を説明する。`cafe`と`coffee_shop`のような分類名の違いでも結果が変わる。無料試用は7日・200回という案内で、月次無料枠とは異なる。他社サービスの営業時間補完などがこのAPIにもあるとは推測しない。API呼び出しと現行料金画面は未検証。
+
+
 ## 次に読む
 
 - [OpenPOI API](openpoi-api.md)：別の提供者によるPOI API。収録データと利用条件を区別する。
@@ -47,3 +54,5 @@ Placesでは位置と半径、国、カテゴリ、ブランド、名称、営�
 - [提供者・ホスト版と自前運用の説明](https://www.overturemapsapi.com/docs/intro)（2026-10-14確認）
 
 - [Overture Places API — Query POIs by Category, Brand, Country & Location](https://www.overturemapsapi.com/docs/api-endpoints/places)（2026-10-14確認）
+
+- [API.marketの周辺施設API紹介](https://api.market/blog/ayatskov/apihub/nearby-places-api-overture-maps-lat-lon)（2026-12-04本文確認。操作・再現実験は未実施）

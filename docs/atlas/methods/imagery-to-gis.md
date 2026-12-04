@@ -2,7 +2,7 @@
 layout: default
 title: 画像からGIS情報を作る解析と検証
 category: methods
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 画像からGIS情報を作る解析と検証
@@ -31,6 +31,13 @@ updated: 2026-12-03
 | 処理 | 画像の分類、物体の検出、画素ごとの領域分割のどれが目的に合うか |
 | 出力 | クラス名、検出位置、分類ラスター、抽出ポリゴンなど。スコアの意味も残す |
 | 検証 | 誤検出・見逃し、地域や時期による差、GISレイヤー化した後の位置・形状 |
+
+## 地図画像の位置合わせと線の抽出を分ける
+
+地図画像をGISで使うときは、画像上の点と地上座標を対応付ける位置合わせと、画像の線を地物へ変換する抽出を別々に確認する。位置合わせがずれていれば、輪郭を正しくなぞっても現実の場所からずれる。
+
+2026年12月4日の公開試行では、著者がChatGPTを使って基準点からGeoTIFFを作り、赤線をGeoJSONへ変換し、QGISで重ねて見比べている。同じ背景地図の利用で改善したという目視報告であり、定量的な誤差や他の地図での再現性は示されていない。基準点とは別の地点でずれを確かめ、座標系・解像度・変換方法を記録してから分析に用いる。
+
 
 ## 学習用の正解も点検する
 
@@ -137,3 +144,5 @@ Miltonの2,556地点付きパノラマの評価では、被災前情報だけの
 - [Taking Hyperspectral Image Analysis to the Web](https://www.esri.com/arcgis-blog/products/arcgis-pro/imagery/hyperspectral-analysis-in-web)（2026-11-20公開、2026-11-22本文確認。再解析なし）
 - [Esri：Image Analyst 3.8のGeoAI更新](https://www.esri.com/arcgis-blog/products/arcgis-pro/geoai/whats-new-for-geoai-in-the-arcgis-pro-3-8-image-analyst-extension)（2026-11-19公開、2026-11-23本文確認。操作未検証）
 - [TerraLab：Detect Objects Using Deep Learning in QGIS](https://terra-lab.ai/blog/detect-objects-deep-learning-qgis)（2026-11-27公開、2026-11-29本文確認。導入・精度試験なし）
+
+- [ChatGPTによるジオリファレンスの試行](https://qiita.com/yu-kosame/items/f346d3e28efa16ba7d42)（2026-12-04本文確認。操作・再現実験は未実施）

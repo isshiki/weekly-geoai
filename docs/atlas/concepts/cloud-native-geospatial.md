@@ -2,7 +2,7 @@
 layout: default
 title: Cloud Native Geospatial
 category: concepts
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Cloud Native Geospatial
@@ -29,6 +29,13 @@ Cloud Native Geospatial（CNG）は、地理空間データをクラウド上で
 公園の境界・入口・園路を保存する場合、Web表示にはGeoJSON、QGISで複数レイヤーを管理・編集する用途にはGeoPackageが候補になる。Shapefileは既存資産や納品指定への対応に使い、関連ファイル一式と属性の制約に注意する。大量の地物から必要な列を読んで分析するならGeoParquet、航空写真や標高ならGeoTIFFを検討する。
 
 形式の変換後は、位置・座標系・属性・欠損値を確認する。GeoTIFFすべてが部分取得に最適化されたCOGとは限らず、保存形式と配信方法も分けて選ぶ。[GISファイル形式の選び方](https://blog.masahiko.info/entry/2026/12/03/113000)（2026-12-03本文確認、操作未実施）。
+
+## 形式の変換と属性の整理は別の作業
+
+ファイル形式が増えても、古い形式が直ちに不要になるわけではない。既存システムとの交換、手元での編集、Web表示、大量データの分析では、必要な機能が異なる。受け取ったデータは拡張子だけでなく、属性がどのように格納されているかも確認する。
+
+例えばKMLの説明欄に施設情報がHTMLで入っている場合、GeoPackageへ変換するだけで施設名や住所が別々の列になるとは限らない。KMLには構造化属性を格納するExtendedDataもあり、形式の制約と個別ファイルの作り方を区別する。Shapefileで既に短縮された列名も、別形式への変換だけでは元に戻らない。
+
 
 ### FlatGeobufの形式とRust実装の版を分ける
 
@@ -261,3 +268,5 @@ MIERUNEの10月26日の試作は、TypeScript 7.1ベータのcontent mapperでGe
 
 - [高精細空中写真をCOGとGeoParquetで再構成する](https://qiita.com/lehukuku0120/items/c0c115dcd04b4e50621d)（2026-11-03 Qiita API本文確認）
 - [GDAL：GTIドライバー](https://gdal.org/en/stable/drivers/raster/gti.html)（2026-11-03公式説明確認）
+
+- [ファイル形式が増えた理由と公開データの例](https://blog.masahiko.info/entry/2026/12/04/113000)（2026-12-04本文確認。操作・再現実験は未実施）

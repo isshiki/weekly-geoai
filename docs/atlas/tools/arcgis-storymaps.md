@@ -2,7 +2,7 @@
 layout: default
 title: ArcGIS StoryMaps
 category: tools
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # ArcGIS StoryMaps
@@ -53,6 +53,10 @@ ESRIジャパンの「石碑を辿る旅」は、被災地の伝承館・震災�
 
 ここで重ねたデータは将来に向けた浸水想定であり、2011年に実際に浸水した区域をそのまま示すものではない。訪問記録、地域の証言、想定データを区別して示すことが、地図による説明の信頼性につながる。[紹介記事](https://blog.esrij.com/archives/73105)（2026-12-03本文確認。作品の全操作・再分類データは未検証）。
 
+## 発見の場所と学びに行く場所をつなぐ
+
+日本の恐竜を扱う[公開作品](https://storymaps.arcgis.com/stories/6ead6edfd1dd4dffac4ce2123c5f4f51)は、発見地と写真・論文・展示施設を結び付ける例である。紹介記事の順序は学名の命名順で、発見順ではない。時系列が何を表すかを明示すると、地図を学習や博物館探しの入口にできる。紹介記事は確認したが、作品内の全操作や現在の展示内容は未検証。
+
 ## 出典
 
 - [Beef up your map tours with custom basemaps](https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/beef-up-your-map-tours-with-custom-basemaps)（2026-09-17確認）
@@ -63,3 +67,5 @@ ESRIジャパンの「石碑を辿る旅」は、被災地の伝承館・震災�
 - [Esri：Gamifying GIS: Injecting fun into geographic learning](https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/gamifying-gis-injecting-fun-into-geographic-learning)（2026-11-02公開、2026-11-03本文確認）
 
 - [ESRIジャパン：山梨県廃線MAP](https://blog.esrij.com/archives/73120)（2026-12-02本文確認）
+
+- [ESRIジャパンの恐竜ストーリーマップ紹介](https://blog.esrij.com/archives/72894)（2026-12-04本文確認。操作・再現実験は未実施）

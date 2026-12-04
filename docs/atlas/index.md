@@ -225,6 +225,7 @@ updated: 2026-11-13
 
 - [NVIDIA GeoNeMo](tools/nvidia-geonemo.md)
 - [TorchGeo](tools/torchgeo.md)
+- [Orfeo ToolBox（OTB）](tools/orfeo-toolbox.md)
 - [geo-eval-harness](tools/geo-eval-harness.md)
 - [SateAIs](tools/sateais.md)
 - [GeoAI（geoai-py）](tools/geoai-py.md)
@@ -273,6 +274,7 @@ updated: 2026-11-13
 - [Mapsuke](tools/mapsuke.md)
 - [GeoAgentとOpenGeoAgent](tools/geoagent.md)
 - [Google Maps Agentic UI Toolkit](tools/google-maps-agentic-ui.md)
+- [Mapbox MCP Server](tools/mapbox-mcp-server.md)
 - [Mapbox CLI](tools/mapbox-cli.md)
 - [Mapbox WebMCPによるWeb地図のAI操作](tools/mapbox-webmcp.md)
 - [Mapbox Figma MCP Server](tools/mapbox-figma-mcp.md)

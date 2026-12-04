@@ -2,7 +2,7 @@
 layout: default
 title: CARTO MCP Server
 category: tools
-updated: 2026-11-26
+updated: 2026-12-04
 ---
 
 # CARTO MCP Server
@@ -100,6 +100,11 @@ CARTOの2026年11月3日の解説は、消防署から車で5分以内に到達�
 
 自然言語で聞けることに加え、到達時間の条件、人口の時点、分析方法を確認できることが重要になる。専門家の役割は、依頼ごとに操作するだけでなく、再利用できる手順を設計・確認することにも広がる。これは提供者の考え方と機能説明であり、この架空例による導入効果の実証ではない。
 
+## AIで作るアプリと継続運用の基盤
+
+CARTOの2026年12月3日の解説は、AIで画面や操作を作ることに加え、データ倉庫のアクセス権、タイル配信、集計、地図とグラフの絞り込みの整合を運用基盤として扱う。例えば地図とグラフが別々の集計条件を使えば、見た目が完成しても数値は一致しない。Skills・CLI・MCPを使う場合も、データと権限の正本、処理した条件、結果の検証方法を保つ。新機能発表や性能比較ではなく、同社が示す構成上の考え方である。
+
+
 ## 関連項目
 
 - [Location AI](../concepts/location-ai.md)
@@ -126,3 +131,5 @@ CARTOの2026年11月3日の解説は、消防署から車で5分以内に到達�
 - [CARTO enters the Agentic GIS era with its founder as CEO](https://carto.com/blog/carto-enters-the-agentic-gis-era-with-its-founder-as-ceo/)（2026-10-22本文確認）
 
 - [CARTO：What is self-service analytics, really?](https://carto.com/blog/what-is-self-service-analytics/)（2026-11-03公開、2026-11-04本文確認）
+
+- [CARTO：Vibe code the app, not the plumbing](https://carto.com/blog/vibe-code-the-app-not-the-plumbing/)（2026-12-04本文確認。操作・再現実験は未実施）

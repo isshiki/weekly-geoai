@@ -2,7 +2,7 @@
 layout: default
 title: 標高タイルによる地形指標と測定スケール
 category: methods
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 # 標高タイルによる地形指標と測定スケール
@@ -54,6 +54,14 @@ TerraLabはフランス・ピレネーの約12km²でGLO-30とIGNのLiDAR由来�
 
 2026年12月1日の新規2火山・更新15火山の公開で、優先整備対象51火山がそろった。国内111の活火山すべてが同条件で整備されたという意味ではない。利用時は対象火山、整備範囲、作成年を確認する。Atlasでは配布データの読み込みは実施していない。
 
+## 地形の見た目と分析用の標高を分ける
+
+MapLibreの`queryTerrainElevation`は、公式API仕様では地形の誇張倍率を掛けた標高を返す。坂道の勾配を計算するときは、見やすくするための誇張を分析へ持ち込まない。地形が無効ならnullを返す仕様と、タイル未読込時に0が返ったという開発記事のv5での観察も区別する。
+
+国土地理院のPNG標高タイルではRGB（128, 0, 0）は無効値であり、海抜0mを意味しない。表示の都合で置換しても、分析では欠測として保持する。勾配は標高差を距離で割るため、誤った1点や粗いサンプリングが大きく影響する。補間・平滑化・欠測処理の条件を記録し、プロファイルだけで実際の通行可能性を保証しない。
+
+[MapLibre API仕様](https://maplibre.org/maplibre-gl-js/docs/API/classes/Map/#queryterrainelevation)と[地理院DEM仕様](https://maps.gsi.go.jp/development/demtile.html)を2026-12-04に確認。
+
 ## 出典
 
 - [確認した原文](https://qiita.com/sz_tak/items/5e3e560dc2c9d9ad0e3c)（2026-09-30確認）
@@ -61,3 +69,5 @@ TerraLabはフランス・ピレネーの約12km²でGLO-30とIGNのLiDAR由来�
 - [Free DEM Download: SRTM, Copernicus and LiDAR in QGIS](https://terra-lab.ai/blog/free-dem-download-qgis)（2026-10-12確認）
 
 - [国土地理院：17火山の火山基本図公開](https://www.gsi.go.jp/bousaichiri/bousaichiri61061.html)（2026-12-01公開、2026-12-02本文確認）
+
+- [DEMとMapLibreの勾配プロファイル開発例](https://zenn.dev/keita2399/articles/gsi-dem-maplibre-terrain-profile)（2026-12-04本文確認。操作・再現実験は未実施）

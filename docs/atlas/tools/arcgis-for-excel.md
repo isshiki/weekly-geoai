@@ -2,7 +2,7 @@
 layout: default
 title: ArcGIS for ExcelとPython in Excel
 category: tools
-updated: 2026-10-08
+updated: 2026-12-04
 ---
 
 # ArcGIS for ExcelとPython in Excel
@@ -19,6 +19,13 @@ ArcGIS for Excelは、Microsoft Excelへ地図とArcGISサービスの機能を�
 
 Esriの2026年10月6日の記事では、Python in Excelは固定のライブラリ構成で、追加パッケージを導入できず、ArcGIS API for PythonなどEsriのPythonライブラリには対応していないと説明する。
 
+## 表にある地点から近い施設を探す
+
+2026年10月更新を紹介する12月3日の公式記事では、起点と候補施設を指定し、距離や移動時間で近い施設を探す機能を説明している。顧客や訪問先の表から近隣拠点を探す、といった使い方ができる。対象が多い場合は事前に地物を絞り込む。上限のない一括処理と解釈しない。
+
+スケッチの共有、凡例の検索・並べ替え、属性テーブルのフィールド追加も紹介されている。これらはArcGIS for Excelのアドイン機能で、Python in Excelによるコード実行とは別である。利用するアカウントと各サービスの条件を確認する。
+
+
 ## 人口を加えて調査の優先度を考える例
 
 記事は架空の調査30地点に、半径10マイル圏の2026年人口を付加する。リスクと人口をK-Meansで3群に分け、優先度ラベルを付けて地図で確認する。
@@ -33,3 +40,5 @@ Esriの2026年10月6日の記事では、Python in Excelは固定のライブラ
 ## 出典
 
 - [An Introduction to Python in Excel with ArcGIS for Excel](https://www.esri.com/arcgis-blog/products/arcgis-for-excel/announcements/an-introduction-to-python-in-excel-with-arcgis-for-excel)（2026-10-06公開、2026-10-08確認）
+
+- [ArcGIS for Excelの2026年10月更新](https://blog.esrij.com/archives/73683)（2026-12-04本文確認。操作・再現実験は未実施）
