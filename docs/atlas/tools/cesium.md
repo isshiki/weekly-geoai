@@ -2,7 +2,7 @@
 layout: default
 title: Cesium
 category: tools
-updated: 2026-10-21
+updated: 2026-12-06
 ---
 
 # Cesium
@@ -15,6 +15,8 @@ Cesiumは2026年9月2日、3D Tiles 2.0へ向けたベクタータイルの技�
 
 タイルのペイロードにはglTFを使い、`KHR_mesh_primitive_restart` と `EXT_mesh_polygon` を提案している。Cesiumは、一般的な条件でファイルサイズを最大5分の1へ削減できるとしている。
 
+2026年12月のionでは3D Tiles 2.0を選べる技術プレビューが加わった。REST APIの既定は1.xのままである。正式提供はOGCの採用を条件に2027年1月を予定しており、仕様の確定・利用側の対応と分けて確認する。
+
 ## 表示とスタイリング
 
 - CesiumJSで大規模な3DベクターをLOD付きで表示する。
@@ -24,6 +26,8 @@ Cesiumは2026年9月2日、3D Tiles 2.0へ向けたベクタータイルの技�
 - Cesium for Unrealでもベクターデータを扱える。
 
 技術プレビュー時点では、点のドレープやスタイルなど未対応の機能が残る。ベクタータイルは3D Tiles 1.1と拡張で提供され、3D Tiles 2.0の一部として採用する計画が示されているため、正式仕様やAPIの変更を前提に評価する。
+
+CesiumJS 1.148.1ではGaussian splatにカスタムシェーダーを適用できる。実験的なFeature Layersは3D Tiles 1.1のグループ、GeoJSON、ベクタータイルを扱う。機能の追加と、あらゆる形式・端末での対応完了は区別する。
 
 ## その他の2026年9月更新
 
@@ -79,6 +83,8 @@ JMTの道路改良事例は、Bentley Infrastructure Cloudの設計モデルをC
 
 OAuth 2.0と既存のアカウント権限が適用され、アップロードやタイル化などの書き込みも扱う。公式説明は、変更前の許可を求めるようエージェントへ指示するとしている。これは読み取り専用の保証や、独立した承認機構の実証とは異なる。今回は発表本文の確認で、アカウント接続や操作は実施していない。
 
+2026年12月のion MCP 2.0は、属性名や値を調べる`list_asset_element_properties`と`list_asset_element_property_values`を追加した。追加された照会ツールは読み取り用だが、サーバー全体を読み取り専用とみなすことはできない。接続時は実際に許可する操作を確認する。ここでは公式発表の確認のみで、各SDKやMCPの実行試験は行っていない。
+
 ## 日本語で確認する接続の範囲
 
 Pacific Spatial Solutionsの日本語解説でも、ホスト型MCPによるアセット操作とBIM/CAD照会を確認できる。既報の機能の補足資料として読む。認証・操作確認の仕組みが、対象データの選択やAIの判断の妥当性を保証するわけではない。
@@ -102,3 +108,5 @@ Pacific Spatial Solutionsの日本語解説でも、ホスト型MCPによるア�
 - [Introducing the Cesium ion MCP Server](https://cesium.com/blog/2026/10/12/introducing-the-cesium-ion-mcp-server/)（2026-10-13確認）
 
 - [PSS：Cesium ion MCPサーバーの紹介](https://note.com/pacificspatial/n/n78e0c04b5d04)（2026-10-21本文確認）
+
+- [Cesium Releases in December 2026](https://cesium.com/blog/2026/12/04/cesium-releases-in-december-2026/)（2026-12-07本文確認）

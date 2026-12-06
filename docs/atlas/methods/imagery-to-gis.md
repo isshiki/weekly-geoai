@@ -2,7 +2,7 @@
 layout: default
 title: 画像からGIS情報を作る解析と検証
 category: methods
-updated: 2026-12-04
+updated: 2026-12-06
 ---
 
 # 画像からGIS情報を作る解析と検証
@@ -44,6 +44,12 @@ updated: 2026-12-04
 学習データのラベルは、人が付けた対象の種類・位置・輪郭である。建物の角が欠けたり、別の種類が付いていれば、学習前に修正する。画像をまとめて眺め、地図上の対象とラベルを対応付けて確認する工程を設ける。
 
 製品例では、ArcGIS Pro 3.8のImage Analystが、画像フォルダー・モザイク全体のレビューと地図上のラベル修正を強化した。物体検出のCOCO・YOLO形式や、地球観測画像向けの特徴抽出モデルEO-DINOにも対応する。形式を読み込めることと、ラベルやモデルが目的に合うことは別に確認する。CUDA 13対応では既存GPUとドライバーの互換性にも注意する。
+
+### 街路画像がない建物へ推定を広げる
+
+BuildScaleは、画像と言語を扱うモデル（VLM）が付けた信頼できる用途ラベルを、航空画像やOSMの情報と組み合わせて軽量な予測モデルに学習させる。街路画像が撮られていない建物にも推定を広げるための研究である。
+
+米フロリダ州Orange郡の未学習7地区・専門家ラベル付き5,479棟では、用途6分類のマクロF1が0.536、比較する全件VLMが0.428、OSMのみが0.364だった。平均値の改善がすべての地区で確実に成立するわけではなく、地区単位の再標本化による差の不確実性も示されている。他都市での性能は未検証。推定ラベルを現地確認済みの用途として台帳へ混ぜない。
 
 ## 「見つけた数」だけで評価しない
 
@@ -129,6 +135,12 @@ Miltonの2,556地点付きパノラマの評価では、被災前情報だけの
 
 [論文v1](https://arxiv.org/abs/2612.00626v1)（2026-12-03要旨確認、本文・コード・再現実験は未確認）。研究段階の結果であり、防災判断や規制上のハザードマップの代替とはしない。
 
+### 都市の出来事を描く動画と、防災予測を分ける
+
+Seoul World Model 2は、実在都市の地形・建物などからカメラの高度や経路を計画し、出来事の下絵と説明文を使って動画を生成する。66シナリオで出来事の反映率83.3％を報告するが、比較する前モデルの31.8％はテキストのみを与えた条件である。
+
+この評価は、指定した場面が動画に表れたかを測る。洪水が現実に起こる確率や浸水深が正しいことを示す数値ではない。都市の説明やシナリオの共有に使う場合も、生成映像であることと、観測・物理計算による裏付けの範囲を示す。BuildScale、Seoul World Model 2ともv1本文の確認にとどまり、追試は行っていない。
+
 ## 出典
 
 - [From Imagery to Information: Image Analysis Across ArcGIS](https://www.esri.com/arcgis-blog/products/arcgis/imagery/from-imagery-to-information-image-analysis-across-arcgis)（2026-10-06再確認）
@@ -146,3 +158,7 @@ Miltonの2,556地点付きパノラマの評価では、被災前情報だけの
 - [TerraLab：Detect Objects Using Deep Learning in QGIS](https://terra-lab.ai/blog/detect-objects-deep-learning-qgis)（2026-11-27公開、2026-11-29本文確認。導入・精度試験なし）
 
 - [ChatGPTによるジオリファレンスの試行](https://qiita.com/yu-kosame/items/f346d3e28efa16ba7d42)（2026-12-04本文確認。操作・再現実験は未実施）
+
+- [BuildScale](https://arxiv.org/abs/2612.04698v1)（2026-12-07本文確認）
+
+- [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086v1)（2026-12-07本文確認）

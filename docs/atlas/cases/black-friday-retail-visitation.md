@@ -2,7 +2,7 @@
 layout: default
 title: ブラックフライデーの小売来訪分析
 category: cases
-updated: 2026-11-05
+updated: 2026-12-06
 ---
 
 # ブラックフライデーの小売来訪分析
@@ -25,6 +25,21 @@ Foursquareが2025年の米国ブラックフライデーを対象に、店舗来
 
 Placer.aiの分析では、2025年の家電店は第4四半期の来訪の4.4％がブラックフライデー当日に集中した。一方、量販店や低価格店で最も来訪が多かったのは感謝祭前日の水曜。販促日を比較する際は業態と集計期間をそろえたい。 [What’s Ahead for Black Friday 2026?](https://www.placer.ai/anchor/articles/whats-ahead-for-black-friday-2026)（2026年11月5日確認）
 
+## 通常日比・前年比・週末合計を分ける
+
+2026年のPlacer.ai分析では、比較する期間によって増減の読み方が変わる。
+
+| 対象 | 比較の基準 | 推計来訪の変化 |
+| --- | --- | --- |
+| 小売全体・11月27日 | 2026年1〜9月の日平均 | +35.3％ |
+| 百貨店・11月27日 | 前年のブラックフライデー | −7.2％ |
+| 百貨店・翌土曜 | 前年の対応する土曜 | +4.4％ |
+| 百貨店・金〜日の3日間 | 前年の対応する週末 | −4.1％ |
+
+土曜だけの回復を週末全体の成長と読み替えない。発行元は前年の中西部の大雪も比較に影響したと解釈しており、販促だけの因果効果を測った結果ではない。
+
+Retail TouchPointsの11月30日記事では、当日の前年比をPassByは2.2％減、RetailNextは2.9％減、Sensormaticは4.2％減と報告する。これは調査会社別の推計で、2.2〜4.2％という単一調査の誤差幅ではない。対象店舗・計測方法をそろえずPlacer.aiと混ぜない。店舗への来訪、オンラインへのアクセス、売上も別の指標である。各社の元データは独立に検証していない。
+
 ## 関連項目
 
 - [人流データの時間処理と集計定義](../methods/human-flow-time-processing.md)
@@ -33,3 +48,7 @@ Placer.aiの分析では、2025年の家電店は第4四半期の来訪の4.4％
 ## 出典
 
 - [Foursquare：Top 25 DMAs for Black Friday Shopping: Matching Retail Strategy to Market Surges](https://foursquare.com/resources/blog/ad-tech/top-25-dmas-for-black-friday-shopping-matching-retail-strategy-to-market-surges/)（2026-09-15公開、2026-09-16確認）
+
+- [What Black Friday Reveals About the 2026 Holiday Shopper](https://www.placer.ai/anchor/articles/what-black-friday-reveals-about-the-2026-holiday-shopper)（2026-12-07本文確認）
+
+- [Black Friday 2026 Store Traffic Falls as Shoppers Chase Deeper Discounts, AI Shopping Grows](https://www.retailtouchpoints.com/news/black-friday-2026-store-traffic-falls-as-shoppers-chase-deeper-discounts-ai-shopping-grows/622267/)（2026-12-07本文確認）

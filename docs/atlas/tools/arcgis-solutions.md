@@ -2,7 +2,7 @@
 layout: default
 title: ArcGIS Solutions
 category: tools
-updated: 2026-10-09
+updated: 2026-12-06
 ---
 
 # ArcGIS Solutions
@@ -29,8 +29,16 @@ Solar Panel Inspectionsは、太陽光施設の点検区域・担当・進捗を
 
 似た設備が多数並ぶ現場では、指摘内容だけでなく「どの設備か」を共有することが重要になる。記録の蓄積を繰り返す問題の把握や保守の優先順位付けへつなぐ。この記事はAIによる故障の自動検出や発電量改善の実測を示すものではない。導入には必要なArcGIS製品・利用権限と設備データの準備を確認する。
 
+## 設備台帳と過去画像を突き合わせる
+
+Electric Joint Use Permittingは、電柱に通信線などを取り付ける共架の申請や設備台帳を扱う。Esriの2026年12月4日の解説では、Experience Builderの画像ビューアーにMapillaryの街路画像を加え、台帳と現地の見え方を同じ画面で確かめる方法を紹介した。
+
+利用するLiving AtlasのMapillaryレイヤーはベータ版である。過去画像は、台帳にない設備がいつ頃から写っていたかを絞る手がかりになる。ただし、撮影日の間に起きたことや、写っていない側は分からない。画像の地域的な偏り・撮影日・遮蔽物を確認し、無許可設備の自動検出や設置日時の確定とは区別する。公式の構成例を確認したもので、実環境での操作は未検証。
+
 ## 出典
 
 - [確認した原文](https://www.esri.com/arcgis-blog/products/arcgis-solutions/announcements/whats-new-in-arcgis-solutions-september-2026-release)（2026-09-30確認）
 
 - [Solar Panel Inspectionsの現場点検](https://www.esri.com/arcgis-blog/products/arcgis-solutions/field-mobility/bring-field-discoveries-into-view-with-the-solar-panel-inspections-solution)（2026-10-09確認）
+
+- [Gain better visibility into joint use with Electric Joint Use Permitting and Mapillary](https://www.esri.com/arcgis-blog/products/arcgis-solutions/electric-gas/extend-electric-joint-use-permitting-with-mapillary)（2026-12-07本文確認）

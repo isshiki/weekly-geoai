@@ -210,6 +210,7 @@ nav:
         - Mapsuke: atlas/tools/mapsuke.md
         - GeoAgentとOpenGeoAgent: atlas/tools/geoagent.md
         - Google Maps Agentic UI Toolkit: atlas/tools/google-maps-agentic-ui.md
+        - Google Maps Experience agent tools: atlas/tools/google-maps-experience-agent-tools.md
         - Mapbox MCP Server: atlas/tools/mapbox-mcp-server.md
         - Mapbox CLI: atlas/tools/mapbox-cli.md
         - Mapbox WebMCPによるWeb地図のAI操作: atlas/tools/mapbox-webmcp.md
@@ -268,6 +269,7 @@ nav:
       - 年の一覧: updates/2026/index.md
       - 12月:
         - 月の一覧: updates/2026/12/index.md
+        - 12月6日: updates/2026-12-06.md
         - 12月4日: updates/2026-12-04.md
         - 12月3日: updates/2026-12-03.md
         - 12月2日: updates/2026-12-02.md

@@ -2,7 +2,7 @@
 layout: default
 title: MapLibre GL JS
 category: tools
-updated: 2026-11-29
+updated: 2026-12-06
 ---
 
 # MapLibre GL JS
@@ -17,6 +17,8 @@ MapLibre GL JSは、ベクタータイルなどからインタラクティブな
 - PMTilesなど、追加プロトコルを介した配信形式と組み合わせられる。
 
 線や面、画像を重ねるときは、上の色と下の色をどう混ぜるかも指定できる。たとえば背景の地形を読み取れるように区域を塗る使い方が考えられる。変わるのは描画で、元の区域や数値は変わらない。v6.20.0では残るW3Cブレンドモードが追加され、3Dポリゴンの透明度も属性値に応じて変えられるようになった。例えば建物ごとの値を透け具合で表すことができるが、透明で見えにくいこととデータが存在しないことを混同させない凡例が必要になる。
+
+v6.21.0では地図の傾きや向きを条件に地物を絞り込み、面の角を`fill-rounded-corner-distance`で丸められる。表示の条件を変える機能で、元の地物形状や分析結果を変更するものではない。
 
 ## 使い始める前に
 
@@ -47,6 +49,7 @@ v6.17.0は2026-11-09に公式本文・公開日時を追加確認。ベクター
 
 | バージョン・公式出典 | 公開日（UTC） | 変わったこと・使いどころ | 状態・更新時の注意 |
 | --- | --- | --- | --- |
+| [v6.21.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.21.0) | 2026-12-04 | 傾き・向きによるフィルタ、面の角の丸めを追加。大量の線・面・円の読み込みを改善 | 地球表示・地形のカメラ操作等も修正。2026-12-07公式本文確認、実機未検証 |
 | [v6.20.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.20.0) | 2026-11-27 | W3Cブレンドモードを拡充。3Dポリゴン透明度をデータ駆動に | iOSクリック、高ズームのvertical-perspective、180度経線のクラスタ重複などを修正。2026-11-29公式本文確認、実機未検証 |
 | [v6.18.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.18.0) | 2026-11-11 | 線・塗りつぶし・ラスターにレイヤー合成を追加 | 色の重ね方を指定する描画機能。端末ごとの見え方は未検証 |
 | [v6.17.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.17.0) | 2026-11-07 | 欠けたベクタータイルを上位タイルで補うsparseオプション | 実験機能。iOS 15の文字・アイコン非表示、file・sandbox iframeでの読込を修正。端末検証は未実施 |
@@ -107,3 +110,5 @@ QuickMapServicesの背景地図検索用パッケージはNextGIS Webから独�
 - [v6.16.0（MapLibre GL JS）](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.16.0)（2026-10-26確認）
 
 - [MapLibre GL JS v6.20.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.20.0)（2026-11-29本文確認）
+
+- [MapLibre GL JS v6.21.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.21.0)（2026-12-07本文確認）
