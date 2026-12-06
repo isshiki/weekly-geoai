@@ -2,7 +2,7 @@
 layout: default
 title: 国土数値情報
 category: data
-updated: 2026-12-06
+updated: 2026-12-05
 ---
 
 # 国土数値情報

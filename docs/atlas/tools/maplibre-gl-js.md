@@ -2,7 +2,7 @@
 layout: default
 title: MapLibre GL JS
 category: tools
-updated: 2026-12-06
+updated: 2026-12-05
 ---
 
 # MapLibre GL JS

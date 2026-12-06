@@ -2,7 +2,7 @@
 layout: default
 title: 日本のロケーションインテリジェンス製品・サービス
 category: tools
-updated: 2026-12-06
+updated: 2026-12-05
 ---
 
 # 日本のロケーションインテリジェンス製品・サービス

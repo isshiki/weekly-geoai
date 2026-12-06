@@ -2,7 +2,7 @@
 layout: default
 title: ブラックフライデーの小売来訪分析
 category: cases
-updated: 2026-12-06
+updated: 2026-12-05
 ---
 
 # ブラックフライデーの小売来訪分析

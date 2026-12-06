@@ -2,7 +2,7 @@
 layout: default
 title: 空間分析への埋め込みの組み込み
 category: methods
-updated: 2026-12-06
+updated: 2026-12-05
 ---
 
 # 空間分析への埋め込みの組み込み

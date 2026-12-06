@@ -2,7 +2,7 @@
 layout: default
 title: 画像からGIS情報を作る解析と検証
 category: methods
-updated: 2026-12-06
+updated: 2026-12-05
 ---
 
 # 画像からGIS情報を作る解析と検証

@@ -2,7 +2,7 @@
 layout: default
 title: Google Maps Experience agent tools
 category: tools
-updated: 2026-12-06
+updated: 2026-12-05
 ---
 
 # Google Maps Experience agent tools
