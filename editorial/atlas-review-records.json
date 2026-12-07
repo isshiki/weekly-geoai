@@ -13,7 +13,7 @@
     "reviewed_on": "2026-12-07"
   },
   "atlas/tools/geolibre.md": {
-    "evidence": "v3.3.0リリースノートを2026-10-06に再確認し、用途別の入口を整理。旧版の全出典再監査ではない。",
+    "evidence": "v3.3.0リリースノートを2026-10-06に再確認し、用途別の入口を整理。旧版の全出典再監査ではない。 2026-12-07日次：GeoLibre v3.13.0の本文を確認し関連説明を補足。ページ全体の出典再監査・実行検証は未実施。",
     "next_action": "公式資料の接続前提・提供範囲と本文を照合"
   },
   "atlas/tools/kodawari.md": {
@@ -79,5 +79,20 @@
     "evidence": " 2026-12-07月次整理：本文全体を点検。公式カレンダーで2.0.1の11月20日公開、1.4の保守終了、2.0・1.5の保守期限と2.1予定を再確認。 外部資料の全件再監査・ソフトの実行はしていない。",
     "reviewed_on": "2026-12-07",
     "next_action": "次の主要版公開時にSpatial・DB互換性と保守期限を再確認する。"
+  },
+  "atlas/tools/qgis.md": {
+    "evidence": " 2026-12-07日次：Attribute Table Studio el complemento lleva tus tablas de atributos en QGIS al siguiente nivelの本文を確認し関連説明を補足。ページ全体の出典再監査・実行検証は未実施。"
+  },
+  "atlas/tools/nvidia-geonemo.md": {
+    "evidence": " 2026-12-07日次：名古屋港の沖の船を衛星で数えた。NVIDIAのGeoNeMoは普通の人に使えるのかの本文を確認し関連説明を補足。ページ全体の出典再監査・実行検証は未実施。"
+  },
+  "atlas/concepts/spatial-grids.md": {
+    "evidence": " 2026-12-07日次：低コストで日本を刻む① QGISで標準地域メッシュをレイヤ化せず描画するの本文を確認し関連説明を補足。ページ全体の出典再監査・実行検証は未実施。"
+  },
+  "atlas/data/human-flow-data-quality.md": {
+    "evidence": " 2026-12-07日次：主要観光地107か所の4割で訪日客が減少 台湾が6割超の地点で首位に（帝国データバンク調査）の本文を確認し関連説明を補足。ページ全体の出典再監査・実行検証は未実施。"
+  },
+  "atlas/tools/arcgis-storymaps.md": {
+    "evidence": " 2026-12-07日次：ストーリー マップ紹介: オーストラリアの自然と動物たちの本文を確認し関連説明を補足。ページ全体の出典再監査・実行検証は未実施。"
   }
 }

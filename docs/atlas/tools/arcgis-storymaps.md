@@ -2,7 +2,7 @@
 layout: default
 title: ArcGIS StoryMaps
 category: tools
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 # ArcGIS StoryMaps
@@ -57,6 +57,12 @@ ESRIジャパンの「石碑を辿る旅」は、被災地の伝承館・震災�
 
 日本の恐竜を扱う[公開作品](https://storymaps.arcgis.com/stories/6ead6edfd1dd4dffac4ce2123c5f4f51)は、発見地と写真・論文・展示施設を結び付ける例である。紹介記事の順序は学名の命名順で、発見順ではない。時系列が何を表すかを明示すると、地図を学習や博物館探しの入口にできる。紹介記事は確認したが、作品内の全操作や現在の展示内容は未検証。
 
+## 地点を巡る地図と、話題に合わせた地図を使い分ける
+
+ESRIジャパンの[オーストラリアの自然と動物たち](https://storymaps.arcgis.com/stories/77dc2275803947698e4fc3f7760e324a)は、自然観光地10カ所と固有種10種を紹介する研修作品である。地点を選ぶマップツアーで場所と生態系を結び付け、サイドカーでは海水温や山火事の話題に合わせて地図の種類・縮尺を切り替える。
+
+「どこにあるか」を読者が探す部分と、「その場所で何が起きているか」を順に説明する部分を分けた制作例として参考になる。生成AIが必須の機能ではない。公式紹介本文と作品リンクを確認したが、作品内の全操作や学習効果、動物の保全状況の原典照合は未検証。
+
 ## 出典
 
 - [Beef up your map tours with custom basemaps](https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/beef-up-your-map-tours-with-custom-basemaps)（2026-09-17確認）
@@ -69,3 +75,5 @@ ESRIジャパンの「石碑を辿る旅」は、被災地の伝承館・震災�
 - [ESRIジャパン：山梨県廃線MAP](https://blog.esrij.com/archives/73120)（2026-12-02本文確認）
 
 - [ESRIジャパンの恐竜ストーリーマップ紹介](https://blog.esrij.com/archives/72894)（2026-12-04本文確認。操作・再現実験は未実施）
+
+- [ストーリー マップ紹介: オーストラリアの自然と動物たち](https://blog.esrij.com/archives/73515)（2026-12-07本文確認）

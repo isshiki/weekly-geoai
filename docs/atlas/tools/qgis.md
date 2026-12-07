@@ -1,7 +1,7 @@
 ---
 title: QGIS
 category: tools
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 # QGIS
@@ -40,6 +40,18 @@ QGIS本体の新機能とは分けて読む。公式はクラウド公開を無�
 
 本ページの履歴は4.4からの選集で、以前の版は未整理。MIERUNE記事冒頭の11月15日と公式公開日が異なるため、日付は公式の11月20日を採用した。紹介記事は2027年3月のLTR化予定を案内するが、導入時は最新の配布・サポート案内を確認する。Atlasではインストールや既存プロジェクトの移行試験は行っていない。
 
+## 属性の欠損・集計・更新差分を確かめる
+
+属性テーブルは、店舗の業種や建物の用途など、地図上の対象に付いた情報の表である。「Attribute Table Studio」は、この表を別の表計算ソフトへ移さずに点検する無料のOSSプラグインである。
+
+| 作業 | 確認できること |
+| --- | --- |
+| 列の状態を調べる | 欠損値や値の分布。NULLと0・空文字を区別する |
+| ピボット集計する | 地域・業種などの組み合わせで表をまとめる |
+| 同じレイヤーの新旧版を比べる | 追加・削除と、属性・形状の変更を調べる |
+
+たとえば店舗データを入れ替える前の点検に使える。ただし、データ上の削除だけで閉店とは断定できない。比較する版の時点・収録範囲と、集計対象のフィルターを確かめる。開発元READMEはQGIS 3.40 LTR以降と4.xへの対応を案内している。記事・READMEの確認であり、インストールや実データ比較は未検証。
+
 ## 次に読む
 
 - [ベクターとラスター](../concepts/vector-raster-data.md)：読み込むデータの構造を整理する。
@@ -50,3 +62,6 @@ QGIS本体の新機能とは分けて読む。公式はクラウド公開を無�
 - [QGIS 4.4公式変更履歴](https://www.qgis.org/project/visual-changelogs/visualchangelog44/)（2026-12-02確認）
 - [QGIS LAB：4.4新機能](https://qgis.mierune.co.jp/posts/blog_new_404)（2026-12-02確認）
 - [Processingプロバイダの分離](https://qiita.com/Geo-Jagaimo/items/df177740c04e2d69807e)（2026-12-01公開、2026-12-02著者記事確認。個別コード未実行）
+
+- [Attribute Table Studio el complemento lleva tus tablas de atributos en QGIS al siguiente nivel](https://www.qgis.es/post/2026-12-05-attribute-table-studio/)（2026-12-07本文確認）
+- [Attribute Table Studio公式README](https://github.com/irenejaya/attribute-table-studio)（2026-12-07確認、動作未検証）

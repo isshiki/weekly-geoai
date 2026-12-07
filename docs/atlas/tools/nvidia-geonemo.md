@@ -1,7 +1,7 @@
 ---
 title: NVIDIA GeoNeMo
 category: tools
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 # NVIDIA GeoNeMo
@@ -31,6 +31,14 @@ Overtureは43億件の地物データをGeoNeMoで利用できるようにする
 
 リポジトリはApache 2.0。別途組み込むモデル・データ・第三者資材の条件も確認する。Atlasでは発表とREADMEを確認した段階で、導入・実行・GPU性能比較は行っていない。各社が利用を検討しているという発表を、実運用済みの成果と混同しない。
 
+## 自分の地域で試す際に分けたいこと
+
+名古屋港沖の船を数えた個人記事は、GeoNeMo自体の実行例ではない。筆者は公開Sentinel-2画像249枚から雲・海面反射の少ない34日分を選び、近赤外で海より明るい対象を抽出した。報告値は15～70隻、中央値32.5隻である。
+
+この例から分かるのは、対象を検出する方法に加え、観測できる条件を確かめる重要性である。撮影時刻は午前10時47分ごろに限られ、小さな船を拾いにくい。平日29日と土日5日の中央値の違いを、港の活動全体や曜日の効果と直結させない。晴天時の少数の観測から月間貿易額との関係を調べるにも限界がある。本文確認のみで、画像と検出結果の再評価は行っていない。
+
+2026年12月7日確認の公式導入ページも、公開パッケージ・コンテナイメージはまだなく、ソースは依頼に応じて共有すると案内する。一般向けアプリをすぐ試せる状態とは区別する。ソース導入と必要環境の準備、衛星画像を使う独自分析はそれぞれ別の作業である。
+
 ## 次に読む
 
 - [GeoAIの全体像](../concepts/geoai-overview.md)：モデルによる認識と、エージェントによる操作を分ける。
@@ -42,3 +50,6 @@ Overtureは43億件の地物データをGeoNeMoで利用できるようにする
 - [NVIDIA公式発表](https://blogs.nvidia.com/blog/geonemo-open-toolkit/)（2026-12-01公開、2026-12-02確認）
 - [公式README](https://github.com/NVIDIA/GeoNeMo)（2026-12-02確認）
 - [Overture公式発表](https://overturemaps.org/announcements/2026/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit/)（2026-12-01公開、2026-12-02確認）
+
+- [名古屋港の沖の船を衛星で数えた。NVIDIAのGeoNeMoは普通の人に使えるのか](https://note.com/dreamy_murre1782/n/n70287ba4374e)（2026-12-07本文確認）
+- [GeoNeMo公式導入資料](https://nvidia.github.io/GeoNeMo/get-started/install.html)（2026-12-07確認）
