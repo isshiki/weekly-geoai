@@ -2,7 +2,7 @@
 layout: default
 title: GeoServer
 category: tools
-updated: 2026-11-18
+updated: 2026-12-08
 ---
 
 # GeoServer
@@ -37,6 +37,12 @@ MassGISは、米マサチューセッツ州の地理情報を扱う組織で、2
 - [Cloud Native Geospatial](../concepts/cloud-native-geospatial.md)
 - [CARTO MCP Server](carto-mcp-server.md)
 
+## 自然言語でデータ公開まで進める試作
+
+2026年12月7日のGeoSolutions報告では、ClaudeがMCP経由でSentinel-2画像と農地区画を扱い、COG・PostGISへの準備、GeoServerへの公開、NDVIの計算、MapStoreの集計画面作成を進めた。分析だけでなく、公開先の設定や表示の組み立てまでを支援する例である。
+
+「200クリックから12文」は紹介された一連の作業の比較で、一般的な高速化率や本番品質の保証ではない。GeoServerプラグインとMapStore向けNode.jsサービスは、記事時点ではOSSとして公開予定の試作品である。既に誰でも導入できる正式機能として扱わない。管理操作を許す範囲と変更結果を確認する必要があり、本Atlasでは実行していない。
+
 ## 出典
 
 - [GeoSolutions：GeoSolutions at FOSS4G 2026 in Hiroshima](https://www.geosolutionsgroup.com/news/geosolutions-at-foss4g-2026/)（2026-09-15公開、2026-09-16確認）
@@ -44,3 +50,4 @@ MassGISは、米マサチューセッツ州の地理情報を扱う組織で、2
 - [GeoSolutions at FOSS4G North America 2026 in Sacramento](https://www.geosolutionsgroup.com/news/geosolutions-at-foss4g-na-2026/)（2026-10-08確認）
 
 - [GeoSolutions：Four decades of MassGIS, twenty years on GeoServer](https://www.geosolutionsgroup.com/news/massgis-40-years-geoserver/)（2026-11-17公開、2026-11-18本文確認。運用支援企業による報告で、性能の独立検証は未実施）
+- [AI-dministering GeoServer and MapStore: from 200 clicks to 12 sentences](https://www.geosolutionsgroup.com/blog/ai-dministering-geoserver-mapstore/)（2026-12-08本文確認。新規追記の範囲のみ、実行検証なし）

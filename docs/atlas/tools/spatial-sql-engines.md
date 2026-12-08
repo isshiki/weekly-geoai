@@ -1,7 +1,7 @@
 ---
 title: 空間SQLエンジンの選び方
 category: tools
-updated: 2026-11-01
+updated: 2026-12-08
 ---
 
 # 空間SQLエンジンの選び方
@@ -64,6 +64,14 @@ DatabricksのLakehouse//RTは、レイクハウス上のデータを低遅延・
 
 継続管理するデータベース側の機能と互換性は、[PostGISの重要な更新履歴](postgis.md#release-history)にまとめる。3.7.0の機能追加だけでなく、PostgreSQLの対応範囲や分離された拡張を確認する。
 
+## 繰り返す集計をデータ基盤へ載せる
+
+Databricks上でGeoBrixを使い、地理ファイルをSparkへ読み込んでSpatial SQLで加工する実装例がある。元ファイル、整形した図形、空間結合結果、分析用集計を分け、最後の集計を地図や自然言語照会へ渡す。手元の単発分析より、同じ入力を更新しながら繰り返す処理に向く構成で、Databricksの利用環境とコードの準備が必要である。
+
+神戸市のバス停を中心とする500mの円と250m人口メッシュを重ね、重なり面積の比率で人口を配分している。これは均等分布を仮定する推計で、道路を歩ける範囲や実際のバス利用者数ではない。[面積按分](../methods/polygon-mesh-aggregation.md)の条件も合わせて読む。
+
+著者のOSM線データ4ファイル・計1.65GBの読み込み例では、GeoPandasの逐次処理124.5秒に対しGeoBrixの並列処理39.9秒だった。点データでは差が小さく、処理方式・データ・環境をそろえないまま道具全体の速度の優劣へ一般化しない。Atlasでは再実行していない。
+
 ## 出典
 
 - [Matt Forrest：PostGIS vs GeoPandas vs DuckDB](https://forrest.nyc/postgis-geopandas-duckdb-spatial-engine/)（2026-10-16確認）
@@ -81,3 +89,4 @@ DatabricksのLakehouse//RTは、レイクハウス上のデータを低遅延・
 - [DuckDB：Nearest Joins](https://duckdb.org/docs/2.0/sql/query_syntax/from#nearest-joins)（2026-10-27確認）
 
 - [PostGIS 3.7.0](https://postgis.net/2026/10/PostGIS-3.7.0/)（2026-11-01確認）
+- [GISエンジニアのためのDatabricks入門：Spatial SQLとGeoBrixで始める地理空間パイプライン](https://qiita.com/nagampere/items/c4cb70ad0086dd585ece)（2026-12-08本文確認。新規追記の範囲のみ、実行検証なし）

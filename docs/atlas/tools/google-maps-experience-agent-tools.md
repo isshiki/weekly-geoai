@@ -2,7 +2,7 @@
 layout: default
 title: Google Maps Experience agent tools
 category: tools
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 # Google Maps Experience agent tools
@@ -26,6 +26,11 @@ Maps Experience agent toolsは、AIアプリからGoogle Mapsの施設・経路�
 
 発表はExpediaのホテル案内AIで、具体的な施設名・営業時間・徒歩や車での距離を返す例を紹介する。情報の取得に対応することと、任意の商圏分析や空間集計を実行できることは別である。本ページは公式発表の確認であり、APIの実行や地域ごとの提供範囲、料金の試算は未検証。
 
+## 店舗情報をAIが参照する入口
+
+SEOchatの続報は、Google Mapsの店舗情報が外部AIの回答にも使われる点に注目する。営業時間や施設情報を更新しておく意味が、地図アプリ内の検索だけでなくAIによる案内にも広がる、という見方である。掲載情報の更新がAIの推薦順位や集客を保証するわけではなく、記事はSEO媒体による解説として読む。一般提供の発表自体は12月3日の既報である。
+
 ## 出典
 
 - [Google Maps Platform：Introducing Maps Experience agent tools](https://mapsplatform.google.com/resources/blog/introducing-maps-experience-agent-tools-build-ai-experiences-with-real-world-context/)（2026-12-03公開、2026-12-07本文確認）
+- [Google Maps data now feeds other companies' AI agents](https://seochat.com/news/google-maps-agent-tools-business-data)（2026-12-08本文確認。新規追記の範囲のみ、実行検証なし）

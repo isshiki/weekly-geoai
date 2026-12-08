@@ -2,7 +2,7 @@
 layout: default
 title: 人流データの時間処理と集計定義
 category: methods
-updated: 2026-10-07
+updated: 2026-12-08
 ---
 
 # 人流データの時間処理と集計定義
@@ -81,9 +81,16 @@ Placer.aiの2026年9月Mall Indexは、米国の屋内モール・屋外型セ�
 - [人流データの計測誤差と推計誤差](../data/human-flow-data-quality.md)
 - [日本で使える人流データ](../data/human-flow-data-sources-japan.md)
 
+## 曜日の構成比と来訪数を分ける
+
+Placer.aiのDave & Buster’s分析は、曜日別販促を読む例になる。2026年Q3の全店来訪数は前年比2.1％増だが、既存店はほぼ横ばいだった。一方、1月1日〜10月31日の日曜の週間来訪構成比は19.3％で、日曜の平均滞在は前年より12分長かった。
+
+構成比の上昇は、全体に占める日曜の割合が増えたことを表し、日曜の来訪数が同率で増えたことを意味しない。この記事は10分以上の滞在を対象とし、日曜の半額施策との関連を論じるが、売上・利益への効果や施策単独の因果効果を確定していない。対象店舗、比較期間、滞在条件をそろえて読む。
+
 ## 出典
 
 - [【人の動きを測る】第11回: 点を意味に変える ── 人流データの解析方法](https://note.com/pacificspatial/n/n03ef6902a12c)（2026-09-07確認）
 - [人流データは時間をどう扱う？　観測間隔・滞在判定・時間集計を整理する](https://blog.masahiko.info/entry/2026/09/07/200718)（2026-09-07確認）
 
 - [Placer.ai September 2026 Mall Index: Labor Day Boosts Visits](https://www.placer.ai/anchor/articles/placer-ai-september-2026-mall-index-labor-day-boosts-visits)（2026-10-07確認）
+- [Dave & Buster’s Finds Its Sunday Best in 2026](https://www.placer.ai/anchor/articles/dave-busters-finds-its-sunday-best-in-2026)（2026-12-08本文確認。新規追記の範囲のみ、実行検証なし）

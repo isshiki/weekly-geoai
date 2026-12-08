@@ -1,7 +1,7 @@
 ---
 title: 移動する地物のリアルタイム描画
 category: methods
-updated: 2026-12-03
+updated: 2026-12-08
 ---
 
 # 移動する地物のリアルタイム描画
@@ -58,9 +58,16 @@ ArcGIS Maps SDK for .NET 300.2では、撮影位置・方向・画角を持つ�
 
 - [分析結果の検証と適用範囲](spatial-analysis-validation.md)：地図表示の確認と分析の正しさを分ける。
 
+## 受信・集計機能と配置環境を確認する
+
+ArcGIS Velocityは、位置情報やセンサー情報を取り込み、到着に応じて処理・表示する製品である。2026年11月更新では、AISによる船舶情報やAeroDefenseのドローン検知、観測数または期間を指定する移動統計が紹介された。位置点の最新表示だけでなく、直近の傾向を継続して集計する用途につながる。
+
+同じVelocityでも配置環境により機能が異なる。Samsaraの道路問題などの取り込みはOnline、TCP・UDPの受信などはEnterprise側の追加である。ESRIジャパンの12月7日記事は、Enterprise版が当時の国内サポート対象外と明記する。導入時には必要なフィード、配置先、国内サポートを別々に確認する。
+
 ## 出典
 
 - [Esri：Real-Time Graphics Overlays in ArcGIS Maps SDKs for Native Apps](https://www.esri.com/arcgis-blog/products/developers/developers/real-time-graphics-overlays-in-arcgis-maps-sdks-for-native-apps-benchmark-and-tips)（2026-10-16、ブラウザーで本文確認）
 
 - [Esri：描画性能改善のケーススタディ](https://www.esri.com/arcgis-blog/products/arcgis-pro/mapping/analyze-map-pane-part-two)（2026-10-21本文確認）
 - [Build Apps That Go Anywhere](https://www.esri.com/arcgis-blog/products/maps-sdk/3d-gis/build-apps-that-go-anywhere)（2026-10-23本文確認）
+- [ArcGIS Velocity 2026年11月アップデートの新機能](https://blog.esrij.com/archives/73329)（2026-12-08本文確認。新規追記の範囲のみ、実行検証なし）

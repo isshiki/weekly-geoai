@@ -2,7 +2,7 @@
 layout: default
 title: Cesium
 category: tools
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 # Cesium
@@ -89,6 +89,12 @@ OAuth 2.0と既存のアカウント権限が適用され、アップロード�
 
 Pacific Spatial Solutionsの日本語解説でも、ホスト型MCPによるアセット操作とBIM/CAD照会を確認できる。既報の機能の補足資料として読む。認証・操作確認の仕組みが、対象データの選択やAIの判断の妥当性を保証するわけではない。
 
+## 気象の立体的な分布を伝える
+
+ORION WXの例では、NOAAの気象レーダーなどを3次元格子へ変換し、3D TilesのボクセルとしてCesiumJSで表示する。2011年のタスカルーサ・バーミングハムの竜巻を題材に、時間を切り替えて嵐の内部構造を地形や建物と重ねる。平面の濃淡だけでは伝えにくい高さ方向の変化を示す用途である。
+
+2026年12月7日のCesium記事は、これらの可視化が一般公開された後の利用を今後のこととして説明している。すぐ使える一般向け警報サービスとは扱わない。気象の観測値、計算モデルによる浸水などの推定、背景の3D建物を区別し、立体表示の説得力を予測精度の証明と混同しない。
+
 ## 出典
 
 - [PSS：設計データを3D地図に重ねるCesiumの新機能](https://note.com/pacificspatial/n/n09d882d31390)（2026-09-21公開、2026-09-22確認）
@@ -110,3 +116,4 @@ Pacific Spatial Solutionsの日本語解説でも、ホスト型MCPによるア�
 - [PSS：Cesium ion MCPサーバーの紹介](https://note.com/pacificspatial/n/n78e0c04b5d04)（2026-10-21本文確認）
 
 - [Cesium Releases in December 2026](https://cesium.com/blog/2026/12/04/cesium-releases-in-december-2026/)（2026-12-07本文確認）
+- [ORION WX: Communicating Weather Impacts with 3D Tiles Voxels](https://cesium.com/blog/2026/12/07/orion-wx-weather-with-3d-tiles-voxels/)（2026-12-08本文確認。新規追記の範囲のみ、実行検証なし）

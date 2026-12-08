@@ -106,5 +106,26 @@
   },
   "atlas/concepts/ugcop.md": {
     "evidence": " 2026-12-08：本人ブログの未収録分を本文確認して入門説明・比較条件を補足。実行・全原典の再監査は未実施。"
+  },
+  "atlas/tools/google-maps-experience-agent-tools.md": {
+    "evidence": " 2026-12-08日次：当日の出典本文を確認して用途・条件・提供段階を補足。mbt-mapは記事と公式READMEを確認。既存ページ全体の再監査、APIや分析の実行は未実施。図版は本文・比較表・既存図で足りるため追加なし。"
+  },
+  "atlas/tools/spatial-sql-engines.md": {
+    "evidence": " 2026-12-08日次：当日の出典本文を確認して用途・条件・提供段階を補足。mbt-mapは記事と公式READMEを確認。既存ページ全体の再監査、APIや分析の実行は未実施。図版は本文・比較表・既存図で足りるため追加なし。"
+  },
+  "atlas/tools/geoserver.md": {
+    "evidence": " 2026-12-08日次：当日の出典本文を確認して用途・条件・提供段階を補足。mbt-mapは記事と公式READMEを確認。既存ページ全体の再監査、APIや分析の実行は未実施。図版は本文・比較表・既存図で足りるため追加なし。"
+  },
+  "atlas/methods/human-flow-time-processing.md": {
+    "evidence": " 2026-12-08日次：当日の出典本文を確認して用途・条件・提供段階を補足。mbt-mapは記事と公式READMEを確認。既存ページ全体の再監査、APIや分析の実行は未実施。図版は本文・比較表・既存図で足りるため追加なし。"
+  },
+  "atlas/methods/realtime-map-rendering.md": {
+    "evidence": " 2026-12-08日次：当日の出典本文を確認して用途・条件・提供段階を補足。mbt-mapは記事と公式READMEを確認。既存ページ全体の再監査、APIや分析の実行は未実施。図版は本文・比較表・既存図で足りるため追加なし。"
+  },
+  "atlas/tools/cesium.md": {
+    "evidence": " 2026-12-08日次：当日の出典本文を確認して用途・条件・提供段階を補足。mbt-mapは記事と公式READMEを確認。既存ページ全体の再監査、APIや分析の実行は未実施。図版は本文・比較表・既存図で足りるため追加なし。"
+  },
+  "atlas/tools/mbt-map.md": {
+    "evidence": " 2026-12-08日次：当日の出典本文を確認して用途・条件・提供段階を補足。mbt-mapは記事と公式READMEを確認。既存ページ全体の再監査、APIや分析の実行は未実施。図版は本文・比較表・既存図で足りるため追加なし。"
   }
 }

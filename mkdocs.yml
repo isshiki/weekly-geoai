@@ -147,6 +147,7 @@ nav:
         - MapLibre GL JS: atlas/tools/maplibre-gl-js.md
         - MapLibre Native: atlas/tools/maplibre-native.md
         - MachGL: atlas/tools/machgl.md
+        - mbt-map: atlas/tools/mbt-map.md
         - Early Layers: atlas/tools/early-layers.md
         - OpenLayers: atlas/tools/openlayers.md
         - anymap-ts: atlas/tools/anymap-ts.md

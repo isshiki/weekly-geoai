@@ -198,6 +198,7 @@ updated: 2026-11-13
 - [MapLibre GL JS](tools/maplibre-gl-js.md)
 - [MapLibre Native](tools/maplibre-native.md)
 - [MachGL](tools/machgl.md)
+- [mbt-map](tools/mbt-map.md)
 - [Early Layers](tools/early-layers.md)
 - [OpenLayers](tools/openlayers.md)
 - [anymap-ts](tools/anymap-ts.md)
