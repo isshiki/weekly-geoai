@@ -2,7 +2,7 @@
 layout: default
 title: リアリティーマッピングとデジタルツイン
 category: concepts
-updated: 2026-11-13
+updated: 2026-12-09
 ---
 
 # リアリティーマッピングとデジタルツイン
@@ -49,8 +49,24 @@ updated: 2026-11-13
 TerraLabのフランス10自治体の分析では、2階以上の243,603棟で高さ／階数の中央値が3.07mだった。ただし高さは軒先までで、階数には屋根裏を含み得る。これは著者のデータ比較であり、各階を実測した普遍的な換算係数ではない。用途や地域が異なる3Dモデルへ一律に適用しない。
 
 
+## 観測画像・設計情報・生成モデルを分ける
+
+同じ3D画面でも、観測から作った現況と設計案は役割が異なる。今回確認した製品例では、次の区別が役立つ。
+
+| 対象 | できること | 利用前に確かめること |
+| --- | --- | --- |
+| Drone2Map 2026.2 | ドローンの熱・マルチスペクトル画像を校正し、撮影方向付き画像を閲覧・計測。成果物をAWS・Azureへコピー | 撮影・校正条件と利用環境。提供元の約30％高速化を全処理に一般化しない |
+| ArcGIS for AutoCADの2026年12月更新 | Civil 3Dとの間で設計線形・縦断・測点を同期し、事業範囲をポリゴンで指定 | AutoCAD／Civil 3DとGISの環境、現場の座標基準。AIによる画像抽出はサンプルと導入ガイド |
+| CityEngine 2026.1 | 道路の接続部の車線形状や建物外装を生成し、階別用途から延床面積を集計 | 道路接続は車線数の一致が条件。設計モデルの集計を現況の測量と混同しない |
+
+CityEngineの日本語記事は12月8日公開だが、製品のリリースは11月11日（日本時間12日）である。2026.1がLinux対応の最終版である点は移行時に確認する。UIの単位切り替えが、PythonやVisual CGAを含む全処理へ適用されるわけではない。
+
+Drone2Mapの指定ブログ本文は取得できなかったため、[Esri Communityの開発チーム告知](https://community.esri.com/en/discussion/1722756/arcgis-drone2map-2026-2-is-now-available)で上表の範囲を確認した。ブログ固有の詳細と発表日は未確認。他2件は公式記事本文を確認し、いずれも実機検証はしていない。
+
 ## 出典
 
 - [リアリティー マッピングとデジタルツインの違いとは](https://blog.esrij.com/archives/72125)（2026-09-04確認）
 
 - [How Tall Is a Story? Floor Heights Measured on Real Buildings](https://terra-lab.ai/blog/building-floor-height)（2026-10-12確認）
+- [What’s New in ArcGIS for AutoCAD (December 2026)](https://www.esri.com/arcgis-blog/products/autocad/announcements/whats-new-in-arcgis-for-autocad-december-2026)（2026-12-09確認。実行検証なし）
+- [ArcGIS CityEngine 2026.1をリリースしました！](https://blog.esrij.com/archives/73810)（2026-12-09確認。実行検証なし）

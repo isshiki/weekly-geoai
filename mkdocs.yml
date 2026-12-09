@@ -115,6 +115,7 @@ nav:
         - 地理空間データの来歴とレコード単位のメタデータ: atlas/data/geospatial-record-provenance.md
         - Overtureのデータスキーマ: atlas/data/overture-schema.md
         - GeoJSON：位置と形を交換する形式: atlas/data/geojson.md
+        - 日本の郵便番号エリアの推定境界と人口: atlas/data/jp-postal-polygons.md
         - Portolan: atlas/data/portolan.md
         - Cloud Optimized GeoParquet（COGP）: atlas/data/cloud-optimized-geoparquet.md
         - ParquetのALP浮動小数点符号化: atlas/data/parquet-alp.md
@@ -271,6 +272,7 @@ nav:
       - 年の一覧: updates/2026/index.md
       - 12月:
         - 月の一覧: updates/2026/12/index.md
+        - 12月9日: updates/2026-12-09.md
         - 12月8日: updates/2026-12-08.md
         - 12月7日: updates/2026-12-07.md
         - 12月6日: updates/2026-12-06.md

@@ -159,6 +159,7 @@ updated: 2026-11-13
 - [地理空間データの来歴とレコード単位のメタデータ](data/geospatial-record-provenance.md)
 - [Overtureのデータスキーマ](data/overture-schema.md)
 - [GeoJSON：位置と形を交換する形式](data/geojson.md)
+- [日本の郵便番号エリアの推定境界と人口](data/jp-postal-polygons.md)
 - [Portolan](data/portolan.md)
 - [Cloud Optimized GeoParquet（COGP）](data/cloud-optimized-geoparquet.md)
 - [ParquetのALP浮動小数点符号化](data/parquet-alp.md)

@@ -2,7 +2,7 @@
 layout: default
 title: Cloud Native Geospatial
 category: concepts
-updated: 2026-12-04
+updated: 2026-12-09
 ---
 
 # Cloud Native Geospatial
@@ -230,6 +230,14 @@ MIERUNEの10月26日の試作は、TypeScript 7.1ベータのcontent mapperでGe
 | 住所変換や経路を処理に組み込む | ArcGIS Location Platform |
 
 直接参照はレイヤーを再読込して変更を反映する。Data PipelinesはOnlineでクレジットを消費し、Enterpriseでは12.0以降のAdvanced向けで、Kubernetes対応は予定とされる。専用のSnowflakeネイティブ・ジオコーディングアプリも記事時点では提供予定である。接続や処理を実行検証した結果ではない。
+
+## 属性の索引もデータと同じ版で配る
+
+FlatGeobufの`ts-4.7.0`タグにある属性索引仕様は、`.fgb`本体とは別の`.fgx`ファイルで属性値による検索を支える。単一列のB-treeと、文字列検索用のトライグラムを定義する任意拡張のドラフトで、本体形式は変更しない。TypeScript側では`where`オプションを使う説明がある。
+
+重要なのは、索引が本体の特定位置を参照する一方、本体との版不一致を検出する仕組みを持たないことだ。本体を更新したら索引も再生成または削除する必要がある。不一致による取りこぼしは、取得後に条件を再確認するだけでは回復できない。
+
+固定タグの[package.json](https://raw.githubusercontent.com/flatgeobuf/flatgeobuf/ts-4.7.0/package.json)でTypeScript版4.7.0を、[索引仕様](https://raw.githubusercontent.com/flatgeobuf/flatgeobuf/ts-4.7.0/doc/index-sidecar.md)で上記の条件を確認した（2026-12-09）。リリースページ・APIは取得できず、公開日やAbortSignalの導入変更は未確認。形式の仕様と各言語の提供版を分けて読む。
 
 ## 出典
 
