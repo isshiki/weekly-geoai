@@ -2,7 +2,7 @@
 layout: default
 title: 標高タイルによる地形指標と測定スケール
 category: methods
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 標高タイルによる地形指標と測定スケール
@@ -68,6 +68,18 @@ MapLibreの`queryTerrainElevation`は、公式API仕様では地形の誇張倍�
 
 [MapLibre API仕様](https://maplibre.org/maplibre-gl-js/docs/API/classes/Map/#queryterrainelevation)と[地理院DEM仕様](https://maps.gsi.go.jp/development/demtile.html)を2026-12-04に確認。
 
+## 地形だけで施設の孤立を判定しない
+
+北広島町の実証の後編では、道路を対象地域だけに切り出したことで、範囲外を通る接続が欠け、孤立を誤判定した例を紹介する。浸水を仮定して道路を除く前に、解析範囲の外側も含めた接続と、橋などの属性を確認する必要がある。
+
+施設一覧の欠落や住所から求めた位置のずれも、対象施設や標高を変える。建物数を世帯数へ読み替えず、重要施設の位置と道路を現地や画像で確かめる。この実証は現地確認の優先順位を考える用途で、公式ハザードマップの代替ではない。
+
+## 埋め込みで地表の高さを推定する研究
+
+米国本土113区域を使う研究では、GLO-30から地表の高さを推定する際にAlphaEarthの地域表現を加えた。生態地域を分けた評価で、比較するSentinel-1/2利用構成の平均RMSEは3.14m、AlphaEarth利用構成は2.61mだった。融合方法によって改善幅が異なり、特徴を追加するだけで同じ効果が出るとは限らない。
+
+10m格子での出力と10mの測定精度は別である。参照データの時期や地域、樹木・建物の影響を確認し、日本や未知の地形へそのまま性能を移せるとは考えない。12月8日のプレプリント本文に基づく紹介で、再現実験はしていない。
+
 ## 出典
 
 - [確認した原文](https://qiita.com/sz_tak/items/5e3e560dc2c9d9ad0e3c)（2026-09-30確認）
@@ -78,3 +90,7 @@ MapLibreの`queryTerrainElevation`は、公式API仕様では地形の誇張倍�
 
 - [DEMとMapLibreの勾配プロファイル開発例](https://zenn.dev/keita2399/articles/gsi-dem-maplibre-terrain-profile)（2026-12-04本文確認。操作・再現実験は未実施）
 - [オープンソース地理空間情報のビジネス活用（前編）― 標高データと地形解析](https://qiita.com/plantarum/items/8ff95d7ce7818939f214)（2026-12-09確認。実行検証なし）
+
+- [施設・道路・検証の実証記事](https://qiita.com/plantarum/items/0ab2e8d9443b24262719)（2026-12-10本文確認。実行・独立再現なし）
+
+- [地理空間埋め込みによる地形推定 v1](https://arxiv.org/abs/2612.13604v1)（2026-12-10本文確認。実行・独立再現なし）

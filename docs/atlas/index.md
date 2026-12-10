@@ -280,6 +280,8 @@ updated: 2026-11-13
 - [Google Maps Agentic UI Toolkit](tools/google-maps-agentic-ui.md)
 - [Google Maps Experience agent tools](tools/google-maps-experience-agent-tools.md)
 - [Mapbox MCP Server](tools/mapbox-mcp-server.md)
+- [Mapbox Strata](tools/mapbox-strata.md)
+- [Maproom](tools/maproom.md)
 - [Mapbox CLI](tools/mapbox-cli.md)
 - [Mapbox WebMCPによるWeb地図のAI操作](tools/mapbox-webmcp.md)
 - [Mapbox Figma MCP Server](tools/mapbox-figma-mcp.md)

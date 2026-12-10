@@ -1,7 +1,7 @@
 ---
 title: 地理空間AIエージェントの評価
 category: methods
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 # 地理空間AIエージェントの評価
@@ -88,6 +88,12 @@ Pacific Spatial Solutionsの解説とGoogleの公式紹介は、WHO AFRO等が�
 
 対象文献の検索日は2026年5月12日までであり、11月時点や現在の全製品の能力を測った結果とは扱わない。自然言語で操作できることに加え、利用者が処理を理解し、修正・停止できるかを見るための参考になる。2026年12月8日にブログ本文を確認した範囲で、レビュー原論文の全研究を再監査していない。
 
+## コードが動くことと答えが合うこと
+
+GeoCodeBenchは、公開リポジトリ162件から178課題を作り、実行できるか、出力の構造が合うか、結果が正しいかを順に検査する。12月8日公開のプレプリントでは、GLM-5.2とOpenHandsの構成で実行成功率97.75％、構造の適合率88.20％、正解率57.87％だった。
+
+エラーなしでファイルが出ても、単位や欠損値、空間条件の取り違えは残り得る。実務では出力件数・座標系・既知地点の結果まで確認したい。これは特定の課題群と実行環境での報告値であり、一般のGIS業務の成功率ではない。公開コードを材料にする評価では、学習データとの重複も確認課題になる。
+
 ## 次に読む
 
 - [地理空間データ探索](intelligent-geospatial-data-discovery.md)：条件を整理して検索する仕組み。
@@ -101,3 +107,5 @@ Pacific Spatial Solutionsの解説とGoogleの公式紹介は、WHO AFRO等が�
 - [Putting Earth AI to work: Geospatial agents for our planet’s biggest challenges](https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/)（2026-10-18本文確認）
 
 - [【GeoAI】第23回：Google Earth AIエージェントが示すGeoAIの次の一手](https://note.com/pacificspatial/n/na69d4704a8f5)（2026-10-27確認）
+
+- [GeoCodeBench v1](https://arxiv.org/abs/2612.12374v1)（2026-12-10本文確認。実行・独立再現なし）

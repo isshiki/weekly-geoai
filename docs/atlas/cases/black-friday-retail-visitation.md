@@ -2,7 +2,7 @@
 layout: default
 title: ブラックフライデーの小売来訪分析
 category: cases
-updated: 2026-12-05
+updated: 2026-12-10
 ---
 
 # ブラックフライデーの小売来訪分析
@@ -40,6 +40,12 @@ Placer.aiの分析では、2025年の家電店は第4四半期の来訪の4.4％
 
 Retail TouchPointsの11月30日記事では、当日の前年比をPassByは2.2％減、RetailNextは2.9％減、Sensormaticは4.2％減と報告する。これは調査会社別の推計で、2.2〜4.2％という単一調査の誤差幅ではない。対象店舗・計測方法をそろえずPlacer.aiと混ぜない。店舗への来訪、オンラインへのアクセス、売上も別の指標である。各社の元データは独立に検証していない。
 
+## 月全体と特売週末で結論が変わる例
+
+Placer.aiの2026年11月指数は、米国の屋外型・屋内型・アウトレット各100施設を対象にする。月間来訪の前年比は順に1.6％増、1.2％減、3.3％減だったが、ブラックフライデーの金〜日曜は5.4％増、4.2％増、2.5％増だった。
+
+アウトレットの週末来訪は、同年1〜9月の通常週末平均と比べると107.9％増になる。「前年比2.5％増」と矛盾せず、比較の基準が違う。月間には前年より土曜が1日少ない影響もある。対象施設・曜日構成・比較期間をそろえ、来訪の増加を購入額の増加へ読み替えない。
+
 ## 関連項目
 
 - [人流データの時間処理と集計定義](../methods/human-flow-time-processing.md)
@@ -52,3 +58,5 @@ Retail TouchPointsの11月30日記事では、当日の前年比をPassByは2.2�
 - [What Black Friday Reveals About the 2026 Holiday Shopper](https://www.placer.ai/anchor/articles/what-black-friday-reveals-about-the-2026-holiday-shopper)（2026-12-07本文確認）
 
 - [Black Friday 2026 Store Traffic Falls as Shoppers Chase Deeper Discounts, AI Shopping Grows](https://www.retailtouchpoints.com/news/black-friday-2026-store-traffic-falls-as-shoppers-chase-deeper-discounts-ai-shopping-grows/622267/)（2026-12-07本文確認）
+
+- [2026年11月Mall Index](https://www.placer.ai/anchor/articles/placer-ai-november-2026-mall-index-a-mixed-month-with-a-black-friday-weekend-boost)（2026-12-10本文確認。実行・独立再現なし）
