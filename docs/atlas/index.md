@@ -20,6 +20,7 @@ updated: 2026-11-13
 基礎から順に学ぶ場合は、[初めてのGeoAIの学習ルート](guides/getting-started.md#learning-routes)へ。使いたい道具が決まっている場合は、[ライブラリの更新履歴](#library-history)や[分類別の一覧](#by-category)から直接探せる。
 
 [住所を整えて地図に載せる](guides/address-to-map.md)：住所正規化・座標付与・結果確認を順に進める。
+[統計を地図で伝える](guides/statistical-maps.md)：総数・密度・移動に合う地図を選び、色分けの読み違いを防ぐ。
 
 ### 用途を決めて調べる
 
