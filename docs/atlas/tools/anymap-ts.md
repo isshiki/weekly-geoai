@@ -1,7 +1,7 @@
 ---
 title: anymap-ts
 category: tools
-updated: 2026-11-01
+updated: 2026-12-12
 ---
 
 # anymap-ts
@@ -13,6 +13,14 @@ anymap-tsは、anywidgetを通じてPythonとJavaScriptを連携し、Jupyterな
 2026年10月31日UTC公開のv0.17.3は、Mapbox GL JSを同梱せず、MapboxのCDNから必要時に読み込む方式へ変更した。配布するmapbox.jsは約2MB小さくなるが、Mapbox利用時はローカルスタイルでもapi.mapbox.comへの接続が必要になる。他の描画エンジンはこのMapboxコードを読み込まない。
 
 MapLibreとMapboxの内部プロパティの競合による白紙地図を修正し、ビルド互換性のためmaplibre-glの依存範囲を^5.14.0に制限した。これはanymap-tsの対応条件であり、MapLibre v6全体が利用不能という意味ではない。
+
+## COGをブラウザー側で描く
+
+標高や衛星画像の地図をノートブックやHTMLで配りたい場合、MapLibreMapではWasmでCOG・GeoTIFFを読み、ブラウザー内で描画できる。v0.18.0で追加され、JupyterLite/Pyodideや単独HTMLへの出力にも対応する。専用のタイル生成サーバーを用意しない構成を選べる。
+
+リモートファイルにはCORSとHTTP Rangeなどの配信条件があり、ファイルの大きさや端末性能にも左右される。「専用タイルサーバー不要」は、データ配信や通信まで不要という意味ではない。ローカルファイル・バイト列の入力、配色の変更、地点の画素値の取得も公式例にある。
+
+[v0.18.0公式リリース](https://github.com/opengeos/anymap-ts/releases/tag/v0.18.0)（12月10日UTC公開、2026-12-13本文確認。描画・性能の試験は未実施）。
 
 ## 利用時の確認
 

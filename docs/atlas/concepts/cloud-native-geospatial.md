@@ -2,7 +2,7 @@
 layout: default
 title: Cloud Native Geospatial
 category: concepts
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 # Cloud Native Geospatial
@@ -44,6 +44,12 @@ FlatGeobufはベクター地物をバイナリで保存し、空間索引を使�
 公式CHANGELOGでは、6.1.0が書き込み高速化・索引書き込みメモリー削減・不正入力の境界検査、7.0.0がHTTPクライアントの非同期部分の内製化と互換性変更を担う。7.0.0は最低Rust 1.88、edition 2024、reqwest 0.13を使い、独自HTTPクライアントの型の参照先も変わる。タグ間の差分には他言語の変更も混ざるため、差分に現れた機能をすべてRust 7.0.0の新機能とは扱わない。
 
 [版付き公式CHANGELOG](https://github.com/flatgeobuf/flatgeobuf/blob/rust-7.0.0/src/rust/CHANGELOG.md)・[6.1.0の文書](https://docs.rs/crate/flatgeobuf/6.1.0)（2026-12-03確認。速度・メモリーは未計測）。
+
+### 不具合修正後も、壊れたファイルは再生成する
+
+FlatGeobufのRust 7.1.1は、GeometryCollection内のPolygon・MultiPoint・MultiLineString・MultiPolygonが壊れて書き出される問題を修正した。既に旧版で壊れたファイルは、読むライブラリを更新するだけでは直らず、元データから書き直す必要がある。コレクション外の図形を一律に破損扱いしない。
+
+未定義の属性列は書き込み時にエラーにし、不正なR-treeオフセットも検査する。形式の仕様への対応と、実装が正しく往復保存できることは分けて確認する。[Rust 7.1.1のCHANGELOG](https://github.com/flatgeobuf/flatgeobuf/blob/rust-7.1.1/src/rust/CHANGELOG.md)（12月11日公開、2026-12-13確認。実ファイルでの再現は未実施）。
 
 ## 目的から形式を選ぶ { #choose-format }
 

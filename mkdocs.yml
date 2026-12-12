@@ -217,6 +217,7 @@ nav:
         - Google Maps Experience agent tools: atlas/tools/google-maps-experience-agent-tools.md
         - Mapbox MCP Server: atlas/tools/mapbox-mcp-server.md
         - Mapbox Strata: atlas/tools/mapbox-strata.md
+        - Mapbox Interlaken: atlas/tools/mapbox-interlaken.md
         - Maproom: atlas/tools/maproom.md
         - Mapbox CLI: atlas/tools/mapbox-cli.md
         - Mapbox WebMCPによるWeb地図のAI操作: atlas/tools/mapbox-webmcp.md
@@ -275,6 +276,7 @@ nav:
       - 年の一覧: updates/2026/index.md
       - 12月:
         - 月の一覧: updates/2026/12/index.md
+        - 12月12日: updates/2026-12-12.md
         - 12月11日: updates/2026-12-11.md
         - 12月10日: updates/2026-12-10.md
         - 12月9日: updates/2026-12-09.md

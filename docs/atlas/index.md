@@ -282,6 +282,7 @@ updated: 2026-11-13
 - [Google Maps Experience agent tools](tools/google-maps-experience-agent-tools.md)
 - [Mapbox MCP Server](tools/mapbox-mcp-server.md)
 - [Mapbox Strata](tools/mapbox-strata.md)
+- [Mapbox Interlaken](tools/mapbox-interlaken.md)
 - [Maproom](tools/maproom.md)
 - [Mapbox CLI](tools/mapbox-cli.md)
 - [Mapbox WebMCPによるWeb地図のAI操作](tools/mapbox-webmcp.md)
