@@ -197,6 +197,7 @@ nav:
         - Outscraper：事業者情報の補完: atlas/tools/outscraper.md
         - Overture Maps API: atlas/tools/overture-maps-api.md
         - Mapbox Search Box API: atlas/tools/mapbox-search-box.md
+        - Genba：売場・棚の配置情報: atlas/tools/genba.md
       - 経路・交通データを使う:
         - Valhalla: atlas/tools/valhalla.md
         - NextBillion.ai: atlas/tools/nextbillion-ai.md
@@ -276,6 +277,7 @@ nav:
       - 年の一覧: updates/2026/index.md
       - 12月:
         - 月の一覧: updates/2026/12/index.md
+        - 12月13日: updates/2026-12-13.md
         - 12月12日: updates/2026-12-12.md
         - 12月11日: updates/2026-12-11.md
         - 12月10日: updates/2026-12-10.md

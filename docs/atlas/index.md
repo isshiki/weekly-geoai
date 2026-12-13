@@ -256,6 +256,7 @@ updated: 2026-11-13
 - [Outscraper：事業者情報の補完](tools/outscraper.md)
 - [Overture Maps API](tools/overture-maps-api.md)
 - [Mapbox Search Box API](tools/mapbox-search-box.md)
+- [Genba：売場・棚の配置情報](tools/genba.md)
 
 ### 経路・交通データを使う
 
