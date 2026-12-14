@@ -2,7 +2,7 @@
 layout: default
 title: リアリティーマッピングとデジタルツイン
 category: concepts
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 # リアリティーマッピングとデジタルツイン
@@ -62,6 +62,10 @@ TerraLabのフランス10自治体の分析では、2階以上の243,603棟で�
 CityEngineの日本語記事は12月8日公開だが、製品のリリースは11月11日（日本時間12日）である。2026.1がLinux対応の最終版である点は移行時に確認する。UIの単位切り替えが、PythonやVisual CGAを含む全処理へ適用されるわけではない。
 
 Drone2Mapの指定ブログ本文は取得できなかったため、[Esri Communityの開発チーム告知](https://community.esri.com/en/discussion/1722756/arcgis-drone2map-2026-2-is-now-available)で上表の範囲を確認した。ブログ固有の詳細と発表日は未確認。他2件は公式記事本文を確認し、いずれも実機検証はしていない。
+
+## カメラから自分の位置を知る
+
+配送ロボットが周囲を撮影したとき、映像を地図と照らして自分がどこでどちらを向いているかを推定する仕組みがVPSである。さらに進路を決めるには、写ったものが歩道か障害物かという意味も必要になる。Pacific Spatial SolutionsはNiantic Spatialを例に、位置推定と周囲の理解の違いを解説している。 [出典](https://note.com/pacificspatial/n/n7232d6f597d9)（2026-12-14本文確認）。
 
 ## 出典
 
