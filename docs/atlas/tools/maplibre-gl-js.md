@@ -2,7 +2,7 @@
 layout: default
 title: MapLibre GL JS
 category: tools
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 
 # MapLibre GL JS
@@ -43,6 +43,8 @@ v6.22.0では地形を設定しない平面・地球表示でも霧の効果を�
 - 大量のMarkerをDOM要素として配置する前に、シンボルレイヤーやクラスタリングとの使い分けを検討する。
 - タイル配信では、空レスポンス、CORS、キャッシュ、Range Requestなど、ライブラリ外の配信条件も確認する。
 
+外部の地図スタイルを読み込む場合は、配色に加えて、出典表示のHTMLやタイルの配信情報（TileJSON）も外部から届く。5系を保守している場合は、これらの扱いを修正したv5.24.2の更新内容も確認する。
+
 ## 重要な更新履歴 { #release-history }
 
 v6.17.0は2026-11-09に公式本文・公開日時を追加確認。ベクターソースの実験的な`sparse`オプションは、欠けたタイルを上位タイルから切り出して補う。元データにない詳細を生成する機能ではない。利用する縮尺とデータで表示を確認する。
@@ -66,6 +68,7 @@ v6.17.0は2026-11-09に公式本文・公開日時を追加確認。ベクター
 | [v6.9.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.9.0) | 2026-09-09 | 複雑な文字体系を改善。アラビア語・ヘブライ語をRTLプラグインなしで描画 | setRTLTextPluginなどは非推奨。多言語地図の依存を見直す |
 | [v6.8.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.8.0) | 2026-09-07 | スタイルURL取得と塗りパターンのSDF描画を追加。地形のちらつきを改善 | 読み込み・描画の最適化は処理別の変更であり、全体性能は未計測 |
 | [v6.0.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.0.0) | 2026-07-22 | 配布をESMへ統一。画像欠落時の解決方法やイベントAPIも変更 | UMD版のscript読込やdefault importなど既存コードの移行が必要 |
+| [v5.24.2](https://github.com/maplibre/maplibre-gl-js/releases/tag/v5.24.2) | 2026-12-14 | 5系の修正。出典HTMLの処理、TileJSONの検証、特殊なプロパティ名の扱いを強化 | 2026-12-15公式本文・公開日時確認、実行未検証 |
 | [v5.0.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v5.0.0) | 2024-12-31 | globeで地形を表示。WebGL設定などを拡充 | onの戻り値、WebGL設定の指定場所などに破壊的変更。独自CRSの導入版とは別 |
 
 ## 独自の平面座標系を扱う
