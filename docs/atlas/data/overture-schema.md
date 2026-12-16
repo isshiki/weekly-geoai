@@ -2,7 +2,7 @@
 layout: default
 title: Overtureのデータスキーマ
 category: data
-updated: 2026-12-04
+updated: 2026-12-16
 ---
 
 # Overtureのデータスキーマ
@@ -18,6 +18,12 @@ Overtureのスキーマは、地物の属性と制約を定義する。v2ではP
 | 生成物 | JSON Schema、PySpark検証式、参照文書 |
 
 GeoJSONとGeoParquetを扱うモデルであり、他形式への拡張可能性も説明されている。JSON Schema自体が廃止されるわけではない。
+
+## 日本のデータとつなぐときに確認すること
+
+[財団の加盟発表](https://overturemaps.org/announcements/2026/overture-maps-foundation-welcomes-new-members-introduces-new-model-for-industry-collaboration/)と[運営方針](https://overturemaps.org/blog/2026/four-years-in-building-overture-for-the-long-run/)では、地図データの無料公開を続け、共通ID（GERS）の拡張などに会員が協力する。日本からは青山学院大学、ジオテクノロジーズ、Pacific Spatial Solutionsが初めて参加した。
+
+[ジオテクノロジーズ](https://geot.jp/info-20261215/)は日本地図との連携を検証する方針を示し、[Pacific Spatial Solutions](https://note.com/pacificspatial/n/nc4dcb221a576)は日本の住所や地名の扱いを論点に挙げた。手元の住所録との照合には、使う版の対象地域で住所表記とIDの対応を確かめる。加盟だけで各社のデータの収録状況は判断できない（2026-12-16各社と財団の本文確認）。
 
 ## 移行時の区別
 

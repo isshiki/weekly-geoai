@@ -2,7 +2,7 @@
 layout: default
 title: Polars
 category: tools
-updated: 2026-11-25
+updated: 2026-12-16
 ---
 
 # Polars
@@ -17,11 +17,19 @@ Polarsは、表データをDataFrameとして読み込み、絞り込みや集�
 | --- | --- |
 | Python Polars | 本体。表の処理と2.1.0の実験的GeoParquet入出力を扱う |
 | Spatial Polars | 別パッケージ。Shapelyなどと組み合わせて空間処理を行う。詳細は専用ページへ |
-| GeoPolarsなど他の関連パッケージ | 本体とは公開元・版・提供機能が異なる。名前の近さだけで機能を合算しない |
+| GeoPolars | Polarsのプラグインとして距離や面積を計算する。独自の版番号を持つ |
 
 2.2の公式発表では、実験的GeoParquetの行別バウンディングボックス（bbox covering）列に対応した。各図形を囲む矩形を持つ仕組みであり、これだけで正確な交差判定や空間結合全般を提供する意味ではない。
 
 表処理では、ストリーミングの等値結合で、メモリ予算に収まらない構築側データを分割してディスクへ退避できるようになった。店舗IDなど同じキーで大きな表を結ぶ処理に関わる。利用可能なディスク容量と対象演算を確認する。
+
+## 駅から近い店をGeoPolarsで絞る
+
+[GeoPolars 0.1.0](https://pola.rs/posts/announcing-geopolars/)は、Polarsに追加して使う拡張で、点・線・面と座標参照系を列の型で扱う。駅と各店舗の距離を求め、業種と距離の両方で絞り込める。店舗がどの市区町村に入るかを一括で調べる空間結合は初版では未対応で、[DuckDB Spatial](duckdb.md)などで処理できる。
+
+[大宮駅付近の比較](https://blog.masahiko.info/entry/2026/12/16/181245)では、同じ緯度で経度が0.01度違う2点の距離がGeoPolarsの既定で約903 m、GeoPandasに緯度経度のまま渡すと警告付きで0.01度になった。距離で絞る前に、計算方法と戻り値の単位を確認する。
+
+拡張の初版は[PyPI](https://pypi.org/project/geopolars/0.1.0/)で2026年12月14日配布、公式発表は翌15日。約80の式とGeoParquet入出力を提供する（2026-12-16公式発表・PyPIメタデータ・比較記事確認、未実行）。
 
 ## 重要な更新履歴 { #release-history }
 
