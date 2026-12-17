@@ -1,12 +1,18 @@
 ---
 title: anymap-ts
 category: tools
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # anymap-ts
 
 anymap-tsは、anywidgetを通じてPythonとJavaScriptを連携し、Jupyterなどで対話型の地図を扱うパッケージである。TypeScriptを使った表示側とPython側をつなぎ、MapLibre・Mapboxなどの描画エンジンを利用する。Python環境が必要で、独立したデスクトップGISではない。
+
+## 同じデータを別の地図で見せる
+
+[1.0.0の公式発表](https://github.com/opengeos/anymap-ts/releases/tag/v1.0.0)では、Google Maps、ArcGIS、GeoLibreなど8種類を追加し、描画先は計16種類になった。Pythonから追加したレイヤーを後で操作するための共通の仕組みがあり、地図を切り替えてもレイヤーの削除などを同じ手順で書ける。背景地図の認証や使える機能は描画先ごとに確かめる。
+
+ブラウザー内でデータを集計するDuckDB-WasmのSQL画面と、AIから操作を呼び出すMCPサーバーも加わった（2026-12-16 UTC公開、翌日公式本文確認、実行未検証）。
 
 ## 描画エンジンと配布方法を分ける
 

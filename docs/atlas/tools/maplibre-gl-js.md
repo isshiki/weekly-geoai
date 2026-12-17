@@ -2,7 +2,7 @@
 layout: default
 title: MapLibre GL JS
 category: tools
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 # MapLibre GL JS
@@ -67,6 +67,7 @@ v6.17.0は2026-11-09に公式本文・公開日時を追加確認。ベクター
 | [v6.10.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.10.0) | 2026-09-15 | globeの空表示、面の描画、地形に隠れるMarkerの判定を改善 | 古いSafariの部分的な空白表示も修正。地図全体の速度向上率とは区別 |
 | [v6.9.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.9.0) | 2026-09-09 | 複雑な文字体系を改善。アラビア語・ヘブライ語をRTLプラグインなしで描画 | setRTLTextPluginなどは非推奨。多言語地図の依存を見直す |
 | [v6.8.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.8.0) | 2026-09-07 | スタイルURL取得と塗りパターンのSDF描画を追加。地形のちらつきを改善 | 読み込み・描画の最適化は処理別の変更であり、全体性能は未計測 |
+| [v6.6.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.6.0) | 2026-08-24 | 点のアイコンや文字に高さとその基準を指定できる | 地表基準と海面基準を区別。2026-12-17公式ノート・日時確認、未実行 |
 | [v6.0.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v6.0.0) | 2026-07-22 | 配布をESMへ統一。画像欠落時の解決方法やイベントAPIも変更 | UMD版のscript読込やdefault importなど既存コードの移行が必要 |
 | [v5.24.2](https://github.com/maplibre/maplibre-gl-js/releases/tag/v5.24.2) | 2026-12-14 | 5系の修正。出典HTMLの処理、TileJSONの検証、特殊なプロパティ名の扱いを強化 | 2026-12-15公式本文・公開日時確認、実行未検証 |
 | [v5.0.0](https://github.com/maplibre/maplibre-gl-js/releases/tag/v5.0.0) | 2024-12-31 | globeで地形を表示。WebGL設定などを拡充 | onの戻り値、WebGL設定の指定場所などに破壊的変更。独自CRSの導入版とは別 |
@@ -78,6 +79,10 @@ v6.15.0の実験対応により、地図を描く「方眼紙」にあたる平�
 日本の地域向け座標系で分析格子や測量図を見せる用途が考えられる。ただし、タイルの中身は自動再投影されず、表示先のCRSと四分木グリッドに合うタイルを用意する必要がある。表示のCRS変更だけで距離・面積の計算が正しくなるわけではない。[座標系の基礎](../concepts/coordinate-reference-systems.md)で計算と表示の役割を分けて考える。
 
 [公式CRSガイド](https://maplibre.org/maplibre-gl-js/docs/guides/custom-crs/)・[addProjection](https://maplibre.org/maplibre-gl-js/docs/API/functions/addProjection/)（2026-10-30確認）。日本の座標系での描画・性能は本Atlasでは未検証である。
+
+## 空中の目印はどこからの高さか
+
+[ドローン経路の表示例](https://qiita.com/shinya_nakashima/items/31e7b9f81293152babad)では、経由点を `symbol-height-offset` で浮かせ、線はThree.jsで描く。離陸地点からの高さをそのまま各地点の地表からの高さに使うと、地面が上がった分だけ目印も上にずれる。点と線の両方で、元の高度の基準と `symbol-height-anchor` の地表・海面の指定を照合する（2026-12-17記事本文確認、表示未検証）。
 
 ## GIS基盤と地図画面をつなぐ
 

@@ -2,7 +2,7 @@
 layout: default
 title: GeoPandas
 category: tools
-updated: 2026-10-30
+updated: 2026-12-17
 ---
 
 # GeoPandas
@@ -28,6 +28,10 @@ GeoPandasは、pandasの表に図形と座標参照系（CRS）を持たせるPy
 | [1.1.0](https://geopandas.org/en/stable/docs/changelog.html#version-1-1-0-june-1-2025) | 2025-06-01 | 面の結合時の精度指定、面集合の境界整合性の検証など | Python 3.10以上。対応するShapely・GEOSの条件も確認 |
 | [1.0.0](https://geopandas.org/en/stable/docs/changelog.html#version-1-0-0-june-24-2024) | 2024-06-24 | 形状処理をShapely 2以上へ統一し、標準I/OをPyogrioへ変更 | PyGEOS・古いShapely・rtreeベースの索引への依存を見直す |
 | [0.14](https://geopandas.org/en/stable/docs/changelog.html#version-0-14-sep-15-2023) | 2023-09-15 | 条件を満たす環境でShapely 2を既定に採用 | 1.0での旧エンジン終了に先立つ移行段階 |
+
+## 印刷した地図でも区別できるようにする
+
+[東京23区の作例](https://qiita.com/KEI_YAMA/items/5ab176b6dfb5a9d1c86c)では、GeoPandas 1.2.0で区域の塗りに模様を加え、面・線・点の凡例を一つにまとめている。例えば候補地の点、道路の線、商圏の面を重ねた図なら、白黒で印刷しても記号と凡例を対応付けられるか確かめる。地理院タイルを背景に使うときは出典も添える（2026-12-17記事本文確認、描画未検証）。
 
 ## 使うときの確認点
 
