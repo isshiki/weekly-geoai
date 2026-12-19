@@ -2,7 +2,7 @@
 layout: default
 title: MCP for ArcGIS Location Services
 category: tools
-updated: 2026-11-22
+updated: 2026-12-18
 ---
 
 # MCP for ArcGIS Location Services
@@ -26,6 +26,10 @@ ArcGISには、地図サービスを呼び出す接続と、地図アプリを�
 公式用語集は、開発資料向けMCPの接続先を公開していると説明する。接続先が公開されていることと、作ったアプリが使うArcGISサービスの認証・利用条件は別に確認する。資料の取得だけで利用者の地図を操作したことにはならない。
 
 2026年11月16日のESRIジャパンの案内では、Location PlatformとEnterpriseのMCPはベータで、年内の一般提供を予定している。その後、11月19日の公式発表でLocation ServicesのMCPは正式提供になった。Enterprise側も同時に正式提供になったとは推測しない。開発支援toolkitと、これらのサービス側MCPは提供段階も別々に確認する。
+
+### 組織内の地図を使いたいとき
+
+「候補地までの道順を調べる」なら位置情報サービスを使える。「社内で管理している候補地のうち担当区域に入るものを探す」には、社内の候補地と区域のデータにアクセスできる必要がある。[Esriの正式提供発表](https://www.esri.com/about/newsroom/announcements/esri-brings-location-intelligence-to-ai-agents-with-mcp-support)では、ArcGIS Enterpriseで組織の地図や分析処理をAIから利用する接続も案内している。[ESRIジャパンの国内サポート開始発表](https://kyodonewsprwire.jp/release/202612142271)の対象は、このEnterprise向けMCPサーバーである。
 
 ## 複数サービスを組み合わせる例
 

@@ -2,7 +2,7 @@
 layout: default
 title: ArcGIS StoryMaps
 category: tools
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # ArcGIS StoryMaps
@@ -12,6 +12,10 @@ ArcGIS StoryMapsは、地図と文章・画像などを組み合わせて場所�
 ## 旅の写真を順番と場所で伝える
 
 ESRIジャパンのドイツ旅行記は、スマートフォンの写真と旅の記憶を使う研修作品である。訪問順に写真・文章・地図を動かすマップツアーと、料理の写真から自由に選ぶグリッドを使い分けている。経路を追ってほしい部分と、関心に応じて選んでほしい部分で構成を変える例として読める。AI利用や自動的な旅程復元を実証した記事ではなく、Atlasでは作品の実操作はしていない。
+
+写真から行き先を選ぶ読者には、写真と場所の対応が分かる見出しが役立つ。[ラーメン・つけ麺マップ](https://blog.esrij.com/archives/73422)では、写真の下に店名とメニュー名を載せ、気になる一杯の説明に直接移れるようにしている。
+
+現地で通信できない場合に備えて資料を持ち出すなら、[Briefingsアプリのオフライン確認機能](https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/whats-new-in-the-arcgis-storymaps-briefings-app-december-2026)で、ダウンロード時に地図や埋め込みなどの各部分が表示できるかを確認する。これはプレゼンテーション用のBriefingsで使う機能である。
 
 ## Map tourのカスタム背景地図
 

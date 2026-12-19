@@ -2,7 +2,7 @@
 layout: default
 title: Overtureのデータスキーマ
 category: data
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 # Overtureのデータスキーマ
@@ -44,6 +44,10 @@ Pythonで実行できる独自の検証関数を書くだけでは、そのル�
 スキーマライブラリの版、月次データのリリース日、GeoParquetの形式バージョンは別々に管理する。2026年12月3日UTC公開の2.1.0では、PySparkのbboxの順序が`xmin, ymin, xmax, ymax`へ修正された。従来の順序を前提に位置番号で値を読むコードは見直す。
 
 行政区のsubtypeに応じてadmin_levelを必須とする制約は、JSON Schemaに既にあったものをPydantic・CLIでも検査するようになった。新しい検証で失敗する場合は、実データの変更なのか、従来見逃していた制約違反なのかを切り分ける。
+
+### 範囲検索のコードを別の配布版で使うとき
+
+[2026年12月16日配布版](https://docs.overturemaps.org/blog/2026/12/16/release-notes/)から全テーマで、地物を囲む長方形の座標 `bbox` の順序が `xmin, xmax, ymin, ymax` から `xmin, ymin, xmax, ymax` に変わった。項目名と値は変わらない。例えば西端と東端を取り出すとき、先頭の2項目を使うと新版では西端と南端になる。`xmin` と `xmax` を名前で指定し、既知の地点が範囲内に残るか確認する。
 
 ## 出典
 
