@@ -2,7 +2,7 @@
 layout: default
 title: Cloud Native Geospatial
 category: concepts
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 # Cloud Native Geospatial
@@ -103,6 +103,12 @@ JAXA Earth APIでは、観測した場所と日時を手がかりにSTACのカ�
 
 APIは登録・キー不要で、公式案内では利用回数の制限も設けていない。商用利用の可否は、使うデータのSTACに記載されたライセンスで確認する。作成した地図を公開するときは、JAXA Earth APIを使った旨も明記する。[JAXAのAPI仕様と利用条件](https://data.earth.jaxa.jp/ja/)
 
+### GeoArrowとGeoParquetはどう使い分けるか
+
+カフェの一覧に経度と緯度の列があるとする。2つの数値をひと組の「点」としてApache Arrowの列で扱うための仕様がGeoArrow、点や座標参照系をParquetファイルに保存するための仕様がGeoParquetである。両者は一緒に使える。
+
+[大宮駅付近のカフェ3地点の例](https://blog.masahiko.info/entry/2026/12/19/113000)では、GeoPolarsで点の列を作り、GeoParquet 1.1でGeoArrowに基づく点の表現を使って保存した。読み戻したら、地点IDごとに座標と座標参照系を照合すると、同じ場所として扱えるか確認できる。
+
 ### Polarsで扱う場合
 
 Polarsは表形式データを処理するライブラリである。Python Polars 2.1.0はGeoParquetの読み書きを実験的に追加した。実装PRでは、読み込み時にParquetの`geo`メタデータを解釈し、対応する列にGeoArrowのメタデータを設定すると説明している。地理空間データの受け渡しに関わる更新であり、これだけで空間結合や距離計算まで提供するという意味ではない。
@@ -119,6 +125,10 @@ PRの説明では環境変数による有効化が必要で、書き込みはGeo
 店舗を分析するなら、GeoParquetから必要な列と範囲を読み、集計結果を地図へ渡す。公開用にタイルを生成してPMTilesへまとめる構成も選べる。分析用の原本と描画用タイルを分けた例は[全国メッシュのWeb配信](../methods/national-grid-web-delivery.md)を参照する。
 
 衛星画像なら、STACで時点・範囲に合う資産を探し、COGを読む構成が考えられる。STACにリンクがあっても、その取得権限や品質が保証されるわけではない。利用条件、観測時点、欠損、[来歴](../data/geospatial-record-provenance.md)を確認する。
+
+### 公開データでも接続に認証が必要な場合
+
+[EsriのOverture Maps利用例](https://www.esri.com/arcgis-blog/products/arcgis-living-atlas/data-management/creating-parquet-feature-layers-from-overture-maps-foundation-data)では、公開された住所データから必要な行や列を選び、ArcGISで使うレイヤーを作る。2026年12月18日の記事時点でParquetフィーチャレイヤーはベータ版。元データは公開されていても、使用したArcGIS Data PipelinesがAmazon S3への匿名接続に対応していないため、接続には有効な認証情報が必要だった。
 
 ## 必要な部分だけを読む { #partial-reads }
 
