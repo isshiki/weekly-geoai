@@ -2,7 +2,7 @@
 layout: default
 title: 人流データの時間処理と集計定義
 category: methods
-updated: 2026-12-08
+updated: 2026-12-20
 ---
 
 # 人流データの時間処理と集計定義
@@ -22,6 +22,10 @@ updated: 2026-12-08
 - **補間**は、観測されていない時刻の位置や値を仮定して埋める処理である。
 
 両者は別の処理である。補間した点を実測点と同じ確度で扱うと、移動距離、経路、滞在時間を過度に精密に見せてしまう。
+
+### 車の通った道路を推定する
+
+平行する道路があると、GPSの点を一つずつ最寄りの道路へ移すだけでは、車が何度も道路を乗り換えたように見える場合がある。[ArcGIS Pro 3.8のSnap To Roads](https://www.esri.com/arcgis-blog/products/network-analyst/announcements/whats-new-in-arcgis-network-analyst-for-arcgis-pro-3-8)は、順序のある一連の観測点を道路網に沿わせるツールである。車両ごとに時刻順を確認し、長く記録が途切れた区間では、補正した経路と元の観測点を重ねて確かめる。
 
 ## セッション化
 
