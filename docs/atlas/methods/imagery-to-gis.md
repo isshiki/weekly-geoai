@@ -2,7 +2,7 @@
 layout: default
 title: 画像からGIS情報を作る解析と検証
 category: methods
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # 画像からGIS情報を作る解析と検証
@@ -49,6 +49,12 @@ updated: 2026-12-20
 ## 手を動かして確かめる
 
 [16画素の画像評価演習](../guides/imagery-evaluation-exercise.md)では、正解と予測を図で照合し、誤検出・見逃しと評価指標を手計算・Pythonで確認できる。
+
+## 苗を何月に用意するか、畑の緑から考える
+
+サツマイモは出荷量だけでは苗を植えた月が分かりにくい。kenkenvw氏は、衛星Sentinel-2の画像から畑ごとに緑の量を示す指数（GNDVI）を求め、値が上がる時期から植え付け月を推定した。対象産地では2018年と比べて2026年の4月分の面積が約2倍、6月分が約半分になり、春先に用意する苗の数を見直す手掛かりになった。
+
+衛星に写るのは葉が茂る様子で、植え付けから時間差がある。4月に植えたと分かっている8区画のうち7区画で判定が合ったが、他の月の畑を誤って4月と判定した割合はこの数字からは分からない。
 
 ## 事例を読むときの分け方
 
@@ -171,6 +177,8 @@ Seoul World Model 2は、実在都市の地形・建物などからカメラの�
 この評価は、指定した場面が動画に表れたかを測る。洪水が現実に起こる確率や浸水深が正しいことを示す数値ではない。都市の説明やシナリオの共有に使う場合も、生成映像であることと、観測・物理計算による裏付けの範囲を示す。BuildScale、Seoul World Model 2ともv1本文の確認にとどまり、追試は行っていない。
 
 ## 出典
+
+- [kenkenvw氏の定植月推定（2026-12-20）](https://qiita.com/kenkenvw/items/788a8ab0a2b964b8cb1f)（2026-12-21本文確認）
 
 - [From Imagery to Information: Image Analysis Across ArcGIS](https://www.esri.com/arcgis-blog/products/arcgis/imagery/from-imagery-to-information-image-analysis-across-arcgis)（2026-10-06再確認）
 - [scikit-learn: Metrics and scoring](https://scikit-learn.org/stable/modules/model_evaluation.html)（適合率・再現率・Jaccardの定義を2026-10-06確認）

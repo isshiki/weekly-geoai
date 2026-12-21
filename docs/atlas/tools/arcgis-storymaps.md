@@ -2,7 +2,7 @@
 layout: default
 title: ArcGIS StoryMaps
 category: tools
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # ArcGIS StoryMaps
@@ -71,7 +71,11 @@ ESRIジャパンの[オーストラリアの自然と動物たち](https://story
 
 「どこにあるか」を読者が探す部分と、「その場所で何が起きているか」を順に説明する部分を分けた制作例として参考になる。生成AIが必須の機能ではない。公式紹介本文と作品リンクを確認したが、作品内の全操作や学習効果、動物の保全状況の原典照合は未検証。
 
+イタリアワインの例では、まず文章を読み進めると地図が主要産地の5州を順に示す。個々のワイナリーを知りたいときは写真を選ぶと住所や公式サイトが分かる。産地全体の位置関係を伝える場面と、読者が気になった一軒を調べる場面で、地図の縮尺と操作を変える使い方だ。
+
 ## 出典
+
+- [ESRIジャパンのイタリアワイン紹介（2026-12-21）](https://blog.esrij.com/archives/72904)（2026-12-21本文確認）
 
 - [Beef up your map tours with custom basemaps](https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/beef-up-your-map-tours-with-custom-basemaps)（2026-09-17確認）
 - [Generate a theme with the ArcGIS StoryMaps assistant](https://www.esri.com/arcgis-blog/products/arcgis-storymaps/constituent-engagement/generate-a-theme-with-the-arcgis-storymaps-assistant)（2026-09-19確認）
