@@ -2,7 +2,7 @@
 layout: default
 title: Cloud Native Geospatial
 category: concepts
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 # Cloud Native Geospatial
@@ -108,6 +108,12 @@ APIは登録・キー不要で、公式案内では利用回数の制限も設�
 カフェの一覧に経度と緯度の列があるとする。2つの数値をひと組の「点」としてApache Arrowの列で扱うための仕様がGeoArrow、点や座標参照系をParquetファイルに保存するための仕様がGeoParquetである。両者は一緒に使える。
 
 [大宮駅付近のカフェ3地点の例](https://blog.masahiko.info/entry/2026/12/19/113000)では、GeoPolarsで点の列を作り、GeoParquet 1.1でGeoArrowに基づく点の表現を使って保存した。読み戻したら、地点IDごとに座標と座標参照系を照合すると、同じ場所として扱えるか確認できる。
+
+### 同じ点を文字とバイト列で渡すとき
+
+カフェの位置を別のアプリに渡すとき、点をどう書き表すかも選べる。図形を文字で記すのがWKT、バイト列で記すのがWKBだ。例えば `POINT (1 2)` はWKTで書いた点で、[Shapelyでの変換例](https://blog.masahiko.info/entry/2026/12/21/113000)では21バイトのWKBに変えて読み戻すと、同じ座標の点になった。
+
+この数字だけでは、経度・緯度の「度」か、平面上の「メートル」かは分からない。図形を表す標準の[WKT](https://postgis.net/docs/ST_AsText.html)と[WKB](https://postgis.net/docs/ST_AsBinary.html)には座標参照系の識別子（SRID）が入らない。図形の列だけを取り出すときは、元のファイルやデータベースに記録された座標参照系も一緒に伝えよう。
 
 ### Polarsで扱う場合
 
