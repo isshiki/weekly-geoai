@@ -143,7 +143,7 @@
 | [Google Maps Experience agent tools](../docs/atlas/tools/google-maps-experience-agent-tools.md) | 2026-12-08 | 未抽出 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／本文に未確認等の記載あり：本ページは公式発表の確認であり、APIの実行や地域ごとの提供範囲、料金の試算は未検証 |  2026-12-08日次：当日の出典本文を確認して用途・条件・提供段階を補足。mbt-mapは記事と公式READMEを確認。既存ページ全体の再監査、APIや分析の実行は未実施。図版は本文・比較表・既存図で足りるため追加なし。 |
 | [Google MapsのAsk MapsとImmersive Navigation](../docs/atlas/tools/google-maps-gemini.md) | 2026-11-27 | 2026-09-29〜2026-11-01 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [Google Maps Platformの3D地図・場所UI・スタイル](../docs/atlas/tools/google-maps-platform-visualization.md) | 2026-11-10 | 2026-10-30 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／本文に未確認等の記載あり：Google公式発表（2026-11-10本文確認、実操作未検証） | 未記録 |
-| [Google Places Insights](../docs/atlas/tools/google-places-insights.md) | 2026-11-12 | 2026-09-07〜2026-10-30 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
+| [Google Places Insights](../docs/atlas/tools/google-places-insights.md) | 2026-12-21 | 2026-09-07〜2026-10-30 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／本文に未確認等の記載あり：実行未検証） | 未記録 |
 | [H3](../docs/atlas/tools/h3.md) | 2026-12-13 | 2026-09-06 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／本文に未確認等の記載あり：出版社本文は403で未取得 | 未記録 |
 | [HIFLD Next Explorerとブラウザー内GeoAI](../docs/atlas/tools/hifld-next-explorer.md) | 2026-12-03 | 未抽出 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |
 | [IPinfo Places](../docs/atlas/tools/ipinfo-places.md) | 2026-09-23 | 2026-09-23 | 未記録 | 高・毎月候補 | 提供状況・仕様・料金・利用条件／記載未検出（完了を意味しない） | 未記録 |

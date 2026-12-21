@@ -2,7 +2,7 @@
 layout: default
 title: Google Places Insights
 category: tools
-updated: 2026-11-12
+updated: 2026-12-21
 ---
 
 # Google Places Insights
@@ -40,11 +40,6 @@ BigQuery上で利用するデータセットで、東京を含む主要都市の
 
 施設数の変化には、実世界の開店・閉店だけでなく、データの追加、修正、カテゴリー変更、検索条件の違いが含まれ得る。月ごとの増減を事業活動の変化と解釈する前に、対象カテゴリー、境界、フィルター、スナップショット日を固定する。
 
-## 関連項目
-
-- [H3](h3.md)
-- [Foursquare Placesへのパートナーデータ取り込み](../data/foursquare-partner-places.md)
-
 ## 件数とプレイスIDの出力範囲
 
 2026-10-30に概要文書を確認。PLACES_COUNT_PER_H3・PLACES_COUNT_V2・PLACES_COUNT_PER_TYPE_V2は、結果の1行につき最大250件のプレイスIDを返す。件数が250件を超える場合、このID配列を対象地域の全店舗一覧として扱わない。旧PLACES_COUNTは同じID出力の対象ではない。
@@ -55,7 +50,26 @@ BigQuery上で利用するデータセットで、東京を含む主要都市の
 
 GoogleのGeospatial Analytics Playgroundは、ロンドンのカフェが集中する場所をH3の区画ごとに探す例を紹介している。回答には実行用のBigQuery SQLが付く。対象地域、施設の条件、集計区画を読み、必要ならColab Enterpriseで条件を変えて結果を比べられる。 [Google公式の機能紹介](https://mapsplatform.google.com/resources/blog/meet-the-geospatial-analytics-playground-explore-maps-insights-with-ai/)（2026-11-12確認）。
 
+### 「混んでいる」をどう測るか
+
+配送担当者が「渋滞がひどい道はどこ？」と聞いたとする。空いているときの何倍かかるかを知りたい場合と、到着時刻を読みづらい道を知りたい場合では、調べる指標が変わる。前者は実際の所要時間と渋滞のないときの所要時間を比べる。後者では、例えば所要時間を短い順に並べたときの80パーセンタイル（全体の8割がこの時間以内に到着する値）を中央値で割る。
+
+GoogleのPlaygroundでは、店舗・道路・街路画像を別々のAIエージェントが担当する。分野ごとに分析手順を `SKILL.md` に記し、検索する資料やSQL例も分けている。道路の担当は地名から範囲を定め、質問に合う指標を選ぶ。地図を読むときは、次のように色や印が何を表すかを確かめよう。
+
+| 質問 | 地図上の表示 | 確かめること |
+| --- | --- | --- |
+| カフェが集まるのはどこ？ | 六角形の区画（H3）を色分け | 店の分類と区画の大きさ |
+| 遅れが大きいのはどの道？ | 道路に沿って線を色分け | 対象時間帯と遅れの基準 |
+| 傾いて見える電柱はどこ？ | 画像付きのピン | [判定の根拠となった街路画像](../methods/imagery-to-gis.md) |
+
+## 関連項目
+
+- [H3](h3.md)
+- [Foursquare Placesへのパートナーデータ取り込み](../data/foursquare-partner-places.md)
+
 ## 出典
+
+- [Google Cloud：BigQueryとADKを使ったPlaygroundの実装](https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud)（2026-12-15公開、12月21日本文確認。実行未検証）
 
 - [Places Insights release notes](https://developers.google.com/maps/documentation/placesinsights/release-notes)（2026-09-07確認）
 
