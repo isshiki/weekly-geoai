@@ -2,7 +2,7 @@
 layout: default
 title: Cloud Native Geospatial
 category: concepts
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Cloud Native Geospatial
@@ -102,6 +102,10 @@ CRS（座標参照系）を列に持ち、行をまとめた行グループの�
 JAXA Earth APIでは、観測した場所と日時を手がかりにSTACのカタログからファイルを探し、COGから表示範囲と解像度に必要な部分を読み取る。例えば富士山周辺の標高と地表面温度を重ねたいときは、MIERUNEのQGISプラグインを使えば、コードを書かずに地図上でデータを選べる。[JAXAのQGIS操作ガイド](https://data.earth.jaxa.jp/app/qgis/ja/)・[富士山での実演を紹介した記事](https://internet.watch.impress.co.jp/docs/column/chizu3/2152304.html)
 
 APIは登録・キー不要で、公式案内では利用回数の制限も設けていない。商用利用の可否は、使うデータのSTACに記載されたライセンスで確認する。作成した地図を公開するときは、JAXA Earth APIを使った旨も明記する。[JAXAのAPI仕様と利用条件](https://data.earth.jaxa.jp/ja/)
+
+### 表を渡すときに何を保つか
+
+Apache Arrowは、メモリー上で表を列ごとに表すための共通仕様だ。例えば在庫数に空欄がある表をpandasからPyArrow経由でPolarsへ渡したら、整数の列が整数のままか、空欄が同じ行に残ったかを確かめる。受け取る側が同じメモリーを直接読めればコピーを省けるが、変換のたびに省けるとは限らない。
 
 ### GeoArrowとGeoParquetはどう使い分けるか
 
@@ -262,6 +266,8 @@ FlatGeobufの`ts-4.7.0`タグにある属性索引仕様は、`.fgb`本体とは
 固定タグの[package.json](https://raw.githubusercontent.com/flatgeobuf/flatgeobuf/ts-4.7.0/package.json)でTypeScript版4.7.0を、[索引仕様](https://raw.githubusercontent.com/flatgeobuf/flatgeobuf/ts-4.7.0/doc/index-sidecar.md)で上記の条件を確認した（2026-12-09）。リリースページ・APIは取得できず、公開日やAbortSignalの導入変更は未確認。形式の仕様と各言語の提供版を分けて読む。
 
 ## 出典
+
+- [一色政彦氏のApache Arrow入門](https://blog.masahiko.info/entry/2026/12/22/113000)（2026-12-22、記事本文を確認）
 
 - [Python Polars 2.1.0：公式リリース](https://github.com/pola-rs/polars/releases/tag/py-2.1.0)・[GeoParquet入出力の実装PR](https://github.com/pola-rs/polars/pull/29987)（2026-10-26確認）
 

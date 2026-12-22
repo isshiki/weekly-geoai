@@ -2,7 +2,7 @@
 layout: default
 title: CARTO MCP Server
 category: tools
-updated: 2026-12-10
+updated: 2026-12-22
 ---
 
 # CARTO MCP Server
@@ -15,6 +15,10 @@ CARTO Hosted Appsは、作成した地理空間WebアプリをCARTO内に配置�
 
 MCPによるツール接続に加え、アプリの作成・配置・版の復元までを扱う。2026年11月5日の発表では、CARTO顧客向けの限定プレビューで、CloudとSelf-hostedに対応すると説明している。利用希望者は担当窓口への問い合わせが必要。Atlasでは実動作や権限制御の試験を行っていない。[CARTOの発表](https://carto.com/blog/generative-spatial-apps-hosted-in-carto/)（2026年11月7日確認）
 
+
+## CARTOを開いたまま地図や分析手順を直す
+
+管理者がAI設定で有効にすると、Builderでは地図の色分けを、Workflowsでは商圏の集計手順を言葉で指示できる。この使い方では外部のAIに接続するためのMCPサーバーやコマンドラインツールの導入は不要だ。変更は履歴から戻せる。候補地を比べるときは、変更前後で対象データや集計範囲まで変わっていないかを確認する。
 
 ## Claudeからの利用
 
@@ -119,6 +123,8 @@ CARTOの「26の地図・アプリ」集には、出店、監視、リスクな�
 - [ロケーションインテリジェンス](../concepts/location-intelligence.md)
 
 ## 出典
+
+- [CARTO公式解説](https://carto.com/blog/ai-assistants-carto-builder-workflows/)（2026-12-22、記事本文を確認）
 
 - [Extend Databricks Genie Code with CARTO's Agentic GIS platform](https://carto.com/blog/extend-databricks-genie-code-with-cartos-agentic-gis-platform/)（2026-09-18確認）
 

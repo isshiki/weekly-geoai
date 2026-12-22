@@ -1,7 +1,7 @@
 ---
 title: ベクターとラスター：データの表し方
 category: concepts
-updated: 2026-12-14
+updated: 2026-12-22
 ---
 
 # ベクターとラスター：データの表し方
@@ -54,6 +54,12 @@ TerraLabは、914点のKMZをQGISで直接編集したテストで、保存後�
 
 下水道台帳の例では、管渠やマンホールなど4レイヤーに分かれた計24ファイルを、レイヤーを分けたまま1つのGeoPackageへ保存できる。点検履歴の表も同居できる。配布するファイルを減らしたい場合に便利で、複数人が同時に書き込むならPostGISなども検討する。 [出典](https://note.com/mapquest_m/n/n24f89543b96e)（2026-12-14本文確認）。
 
+## 条件に合わない場所と、判定できない場所を分ける
+
+標高と土地利用を重ねて「標高300m以上、または建物用地」を探すとする。QGIS 3.44のラスタ計算機の例では、片方が条件を満たしても、もう片方が欠測（NoData）なら結果が欠けた。地図の空白を一律に「該当しない」と数えると、候補を取りこぼす。
+
+まず元の格子の範囲や位置をそろえ、欠測の場所を確認する。仮の値で埋める場合は元の欠測範囲も残す。雨量なら、観測できなかった時間を0mmに置き換えると、雨が降らなかった時間と見分けられなくなる。
+
 ## 次に読む
 
 - [座標参照系](coordinate-reference-systems.md)：データの位置と単位を確認する。
@@ -62,6 +68,8 @@ TerraLabは、914点のKMZをQGISで直接編集したテストで、保存後�
 - [Cloud Native Geospatial](cloud-native-geospatial.md)：データの表現と、保存・配信形式の役割を分けて読む。
 
 ## 出典
+
+- [ラスタ計算機](https://qgis.mierune.co.jp/posts/howto_use_raster-calculator)、[NoDataの扱い](https://qgis.mierune.co.jp/posts/howto_raster-calculator_nodata)、[レイヤー統合](https://terra-lab.ai/blog/merge-layers-qgis)、[合成降雨](https://qiita.com/rino_yume/items/a3dbfaba2c3d60677880)（2026-12-22、記事本文を確認）
 
 - [QGIS 3.44: Vector Data](https://docs.qgis.org/3.44/en/docs/gentle_gis_introduction/vector_data.html)（2026-10-06確認）
 - [QGIS 3.44: Raster Data](https://docs.qgis.org/3.44/en/docs/gentle_gis_introduction/raster_data.html)（2026-10-06確認）
