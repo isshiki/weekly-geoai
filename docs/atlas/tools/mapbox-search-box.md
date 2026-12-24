@@ -2,12 +2,16 @@
 layout: default
 title: Mapbox Search Box API
 category: tools
-updated: 2026-11-02
+updated: 2026-12-24
 ---
 
 # Mapbox Search Box API
 
 Mapbox Search Box APIは、場所やPOIを検索するAPIである。完成した検索アプリではなく、自分のアプリへ検索機能を組み込む開発者向けの窓口で、アクセス用トークンとプログラムからの呼び出しが必要になる。2026年9月15日に自然言語の複数条件検索がPublic Previewとして発表された。
+
+## 地図と店舗一覧を連動させる
+
+店舗検索では、入力した住所を探す処理と、画面内の支店を選ぶ処理を分ける。Mapboxの実装例ではSearch JSが住所入力を補助し、自社の店舗データを載せた地図を動かすと一覧も変わる。ピンを押すと対応する店のカードまでスクロールする。画面外に移った店は一覧から消えるため、「表示範囲の店舗」と件数に添えると利用者が迷いにくい。
 
 ## 自然言語検索の適用範囲
 
@@ -45,6 +49,8 @@ Search BoxはオープンなPOI一括配布とは異なる。公式API資料は�
 - [Location AI](../concepts/location-ai.md)
 
 ## 出典
+
+- [店舗検索の実装例](https://docs.mapbox.com/help/demo-apps/store-locator-web-app/)（2026-12-24確認。実機検証・独立集計は未実施）
 
 - [Mapbox：POIカバレッジの拡大とよりスマートな検索](https://www.mapbox.com/ja/blog/mapbox-search-box-api-expanded-poi-coverage-smarter-search)（2025-10-16公開、2026-09-23確認）
 

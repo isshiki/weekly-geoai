@@ -1,7 +1,7 @@
 ---
 title: QGIS
 category: tools
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # QGIS
@@ -15,6 +15,10 @@ QGISは、地図や地域データを画面で読み込み、編集・分析・�
 AIによる操作支援は追加のプラグイン等で提供される。QGIS本体の分析機能と、[Mapsuke](mapsuke.md)などが操作を手伝う役割を分けて読む。
 
 ## 表示と処理の選択肢
+
+学校まで歩ける範囲を描くとき、近所の子ども全員が通えるかどうかは別に調べる必要がある。実験版のObjectNatは道路に沿った到達圏に加え、施設の受け入れ人数を考慮した分析も扱う。後者には学校ごとの定員と地域ごとの需要が要る。初回は専用の処理で追加パッケージを導入する。
+
+建物を見るときも、立体の表示と階別の集計では必要なデータが違う。QGIS 4.0以降でEsriのシーンレイヤーを開く例では、I3S 1.7以上の3D ObjectとIntegrated Meshを扱う。一方、CityGML2FloorPolygonsはPLATEAUの建物から階ごとの面を作る。階高がない場合の推定値は、現地で測った床の高さや間取りと区別しよう。
 
 QGIS 4.4では、ラスターの複数バンドから風向・流向を矢印や流線で表す機能が加わった。また、観測点から連続した面を推定するTPS補間、DEMから流向や流域を求める処理などを標準のプロセシングで扱える。補間面や推定流域は観測そのものではなく、入力の細かさと処理条件を伴う結果である。
 
@@ -70,6 +74,8 @@ QGIS本体の新機能とは分けて読む。公式はクラウド公開を無�
 - [地形解析のスケール](../methods/terrain-scale.md)：DEMからの推定で必要な条件を知る。
 
 ## 出典
+
+- [ObjectNat実験版](https://plugins.qgis.org/plugins/objectnat_qgis/)、[階別ポリゴン生成](https://qiita.com/onihc/items/ecd694e5e559eef455de)、[シーンレイヤーの表示例](https://qiita.com/Geo-Jagaimo/items/0ebb33558ee6b74dcbcd)（2026-12-24確認。実機検証・独立集計は未実施）
 
 - [QGISでのスライド作成](https://qiita.com/Geo-Jagaimo/items/177c2029b83314a2d911)、[QEP 431の議論](https://qiita.com/Geo-Jagaimo/items/5ef18060cb45fe6975ec)、[AIプラグイン比較](https://terra-lab.ai/blog/qgis-ai-assistant-plugins)（2026-12-22、記事本文を確認）
 

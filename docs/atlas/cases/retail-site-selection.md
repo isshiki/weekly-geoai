@@ -2,7 +2,7 @@
 layout: default
 title: 小売出店候補地のロケーションインテリジェンス
 category: cases
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # 小売出店候補地のロケーションインテリジェンス
@@ -330,6 +330,8 @@ Placer.aiの2026年Q3比較では、Five BelowとOllie’sの全店来訪数は�
 
 ## 開業・来店・推薦を分けて読む
 
+開業の増減は、全体と内訳を並べると読みやすい。Reviewが集計した2025年のスイーツ店の新規開業は、大阪府で前年より1件少なかった。大阪市内の16件減と市外の15件増が打ち消し合った結果だ。閉業数や同じ事業者の移転が分からなければ、営業中の店が郊外へ移ったとは言えない。
+
 - **開業**。[Reviewの調査](https://prtimes.jp/main/html/rd/p/000000115.000043858.html)で東日本の74.5％がそば店というのは、把握したそば・うどん店の開業記録に占める割合。今も営業する店の数や、そばを好む住民の割合を知るには別の調査が要る。
 - **来店**。[米バーガーキングの販促開始週](https://www.placer.ai/anchor/articles/holiday-collabs-deliver-big-for-burger-king-mcdonalds-and-wendys)は週平均比で25.9％増、前年同期比で9.4％増。同じ週でも比較対象で伸び幅が変わる。企画の効果を測るなら季節や休日の影響も調べたい。
 - **推薦**。[エステサロンの調査](https://prtimes.jp/main/html/rd/p/000000048.000096030.html)で、Googleマップ上位20店を7条件で集めた140店のうち、ChatGPTが挙げたのは26店。逆に、ChatGPTが挙げた42店から見ると16店は上位20位の外だった。各条件1回の結果から推薦の仕組みまでは分からない。
@@ -350,6 +352,8 @@ Placer.aiの2026年Q3比較では、Five BelowとOllie’sの全店来訪数は�
 - [DOCOYAフード&ビバレッジ](../tools/docoya-food-beverage.md)
 
 ## 出典
+
+- [Reviewのスイーツ店開業集計](https://prtimes.com/main/html/rd/p/000000116.000043858.html)（2026-12-24確認。実機検証・独立集計は未実施）
 
 - [全国のマクドナルドへの運転時間](https://zenn.dev/penguin_2026/articles/3adc30965170d3)、[11月の新設届出](https://www.data-max.co.jp/article/88570)（2026-12-22、運転時間は技術記事、新設届出は無料公開部分を確認）
 

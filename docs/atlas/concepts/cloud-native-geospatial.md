@@ -2,7 +2,7 @@
 layout: default
 title: Cloud Native Geospatial
 category: concepts
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # Cloud Native Geospatial
@@ -142,6 +142,8 @@ PRの説明では環境変数による有効化が必要で、書き込みはGeo
 
 ## 必要な部分だけを読む { #partial-reads }
 
+東京都の森林の植生指数を求めた例では、衛星画像9日分の転送量が10.58GBから0.84GBに減った。主な理由は、COGから対象範囲だけを読み込んだことだ。GDALで計算から集計、保存までを一つのコマンドにまとめた工夫とは効果を分けて考える。自分の地域で試すときは同じ日付と範囲で転送量を比べよう。
+
 CNGでは、オブジェクトストレージとHTTPSを使い、ファイルの一部や特定のチャンクを取得する。代表的な仕組みは次のとおりである。
 
 - COGは内部タイルとoverviewを持ち、HTTP Range Requestで必要な解像度と範囲を読む。
@@ -266,6 +268,8 @@ FlatGeobufの`ts-4.7.0`タグにある属性索引仕様は、`.fgb`本体とは
 固定タグの[package.json](https://raw.githubusercontent.com/flatgeobuf/flatgeobuf/ts-4.7.0/package.json)でTypeScript版4.7.0を、[索引仕様](https://raw.githubusercontent.com/flatgeobuf/flatgeobuf/ts-4.7.0/doc/index-sidecar.md)で上記の条件を確認した（2026-12-09）。リリースページ・APIは取得できず、公開日やAbortSignalの導入変更は未確認。形式の仕様と各言語の提供版を分けて読む。
 
 ## 出典
+
+- [森林の植生指数の再計算](https://qiita.com/wing787/items/8025e1f0ceb078cd11c0)（2026-12-24確認。実機検証・独立集計は未実施）
 
 - [一色政彦氏のApache Arrow入門](https://blog.masahiko.info/entry/2026/12/22/113000)（2026-12-22、記事本文を確認）
 
