@@ -2,7 +2,7 @@
 layout: default
 title: リアリティーマッピングとデジタルツイン
 category: concepts
-updated: 2026-12-14
+updated: 2026-12-25
 ---
 
 # リアリティーマッピングとデジタルツイン
@@ -36,6 +36,11 @@ updated: 2026-12-14
 
 形式の読み込み成功だけで統合完了としない。「何のためにつなぐか」を先に決め、削った情報と残した情報を確認する。[BIMとGISはなぜつながりにくいのか](https://note.com/pacificspatial/n/nec0da62e2334)（11月9日公開、2026-11-10にnote公式APIで本文確認。変換試験は未実施）。
 
+### 同じ場所の写真は、同じ設備の写真か
+
+ミラリスタのMIRGRIDは、空間を立体の格子に区切り、区画のIDを手がかりに図面や点群、点検写真を結び付ける。たとえば同じ場所でポンプを交換すると、場所は同じでも機器は変わる。点検履歴を追うなら、区画のIDに加えて機器番号と撮影日も残そう。
+
+屋内の詳細をどこまで参照できるかは建物ごとに確認する。米国の緊急対応向けに地図を提供するGeoCommの場合、地域の屋内データを重ねられるのは、データがあり、利用が認められた範囲に限られる。
 
 ## 現地を記録するデータの例 { #確認したポイント }
 
@@ -68,6 +73,8 @@ Drone2Mapの指定ブログ本文は取得できなかったため、[Esri Commu
 配送ロボットが周囲を撮影したとき、映像を地図と照らして自分がどこでどちらを向いているかを推定する仕組みがVPSである。さらに進路を決めるには、写ったものが歩道か障害物かという意味も必要になる。Pacific Spatial SolutionsはNiantic Spatialを例に、位置推定と周囲の理解の違いを解説している。 [出典](https://note.com/pacificspatial/n/n7232d6f597d9)（2026-12-14本文確認）。
 
 ## 出典
+
+- [MIRGRIDの空間アドレス](https://prtimes.com/main/html/rd/p/000000002.000170605.html)、[GeoCommの屋内外データ](https://www.prnewswire.com/news-releases/geocomm-expands-access-to-public-safety-grade-location-data-and-maps-with-new-data-as-a-service-offering-302971342.html)（2026-12-26確認。各社の発表。ポンプ交換は説明用の例。）
 
 - [リアリティー マッピングとデジタルツインの違いとは](https://blog.esrij.com/archives/72125)（2026-09-04確認）
 
