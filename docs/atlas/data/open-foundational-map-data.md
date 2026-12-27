@@ -2,7 +2,7 @@
 layout: default
 title: オープンな基盤地図データと共同整備
 category: data
-updated: 2026-11-27
+updated: 2026-12-26
 ---
 
 # オープンな基盤地図データと共同整備
@@ -37,6 +37,12 @@ Toru Mori氏の2026年11月17日の分析は、Overtureの2026-10-21.0版で日�
 
 これは対象版の分析結果で、全世界・将来の版にも属性がOSM由来だけという意味ではない。公式ガイドはOSMを優先して他ソースで補う構成に加え、対応する建物間で高さ属性を統合する仕組みも説明している。記事ではOSMの収録時点と公開日のずれ、MLの元画像より後に取り壊された建物が残る可能性も指摘する。データの版だけでなく、元情報の時点も確認する。Atlasでは再集計や公開地図の操作検証は行っていない。
 
+## 写真と地図が合わないときに何を確かめるか
+
+地図にある建物が航空写真に見当たらないとき、木に隠れているのか、撮影時期が違うのかで次に調べることが変わる。まず撮影日と地図の更新履歴を比べ、画像で確かめられない場合は保留する。不一致だけで解体時期を決めることはできない。
+
+OpenMapTrustは、OpenStreetMapの建物や道路、地図にない建物の候補などを画像と照らし合わせる評価用データだ。研究チームは9カ国19地域で49,786件を人の目で確認した。モデルの確信度が高い半数を選び、画像で判定できる対象で測った正答率を、全件を自動判定した成績として扱わないようにしよう。
+
 ## OSMの道具を目的別に探す
 
 Awesome OpenStreetMapは、OSMの利用と共同編集を支える道具のリンク集である。初めて探す場合は、何をしたいかで入口を選ぶ。
@@ -63,6 +69,8 @@ OpenStreetMapは、店を持つ人も店名・営業時間・入口などの事�
 - [地理空間データの来歴とレコード単位のメタデータ](geospatial-record-provenance.md)
 
 ## 出典
+
+- [OpenMapTrust初版（arXiv）](https://arxiv.org/abs/2612.40468v1)（2026-12-27確認。プレプリントの要旨を確認。実験の再現はしていない。）
 
 - [Overture：Rethinking the Foundation: Why Geospatial Innovation Demands a New Playbook](https://overturemaps.org/blog/2026/rethinking-the-foundation-why-geospatial-innovation-demands-a-new-playbook/)（2026-09-24公開、2026-09-25確認）
 
