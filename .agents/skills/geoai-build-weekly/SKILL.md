@@ -17,6 +17,7 @@ During Thursday review, also propose a short closing column, 地図とAI、は�
 ## Stage 1: Thursday review
 
 3. Before creating a draft, present a compact proposal containing candidate items, a recommended selection and order, possible groupings, and two or three concrete angles for the writer's two commentary paragraphs.
+   For weekly summaries and proposals, review the same Friday–Thursday Atlas updates and follow “Xで話せそうな気づき” in `editorial/writing-guide.md`. Append 0–2 worthwhile ideas at the end of the chat response only, independent of newsletter selection. Omit the section when empty. Do not imply firsthand use without the writer's own record. Keep these ideas out of the newsletter and Substack.
 4. Wait for the user's selection and comments when that choice would change the issue. Do not mark an item as selected merely because it appeared in a daily note.
 
 ## Stage 2: Markdown draft
