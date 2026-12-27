@@ -2,7 +2,7 @@
 layout: default
 title: AIが扱いやすい地理空間開発環境
 category: methods
-updated: 2026-12-02
+updated: 2026-12-27
 ---
 
 # AIが扱いやすい地理空間開発環境
@@ -45,6 +45,12 @@ Mapbox公式のAgent Skillsは、Web・iOS・Android・Flutterの実装、地図
 | DevKit MCP Server | スタイル管理の機能を提供する |
 
 Skillsの導入だけでAPIの認証・利用条件が不要になったり、操作が自動的に正しくなるわけではない。公式はClaude Code、Cursor、GitHub Copilot対応のVS Codeなどへの導入を案内する。今回は資料確認のみで、導入やAPI呼び出しは行っていない。
+
+## AIが選んだ場所に正しくピンを置く
+
+周辺の観光スポットを薦めるアプリなら、候補の選択と地図への表示を分けられる。embabelを使った開発例では、言語モデルに渡すのは候補の識別子、名前、距離などで、緯度経度は含めない。返ってきた識別子のうち候補外のものを除き、残った分の座標を元データから取り出してピンを置く。
+
+この方法で、モデルが作った座標にピンを置く失敗は避けられる。同名の別店舗を選んだ場合や、登録位置が古い場合は別途確認が必要だ。
 
 ## 実装・評価の順序
 
@@ -139,6 +145,8 @@ GeoSpark（PyPI名geospark-ai）は、LLMから距離・包含・交差・座標
 参考：[Introducing the Mapbox plugin for ChatGPT](https://www.mapbox.com/blog/introducing-the-mapbox-plugin-for-chatgpt)（2026-11-11公開本文確認、実操作・追試なし）。
 
 ## 出典
+
+- [embabelを用いた地図アプリの実装](https://qiita.com/nakasho-dev/items/1d47bd1692e35fa0a8c1)（2026-12-27確認。作者の実装解説を確認。アプリの実行は未検証。）
 
 - [Making deck.gl AI-Ready: What Seven Frontier Models Taught Us About Maps](https://carto.com/blog/making-deckgl-ai-ready/)（2026-09-10確認）
 - [Google Maps Platform Agent Skills](https://github.com/googlemaps/agent-skills)（2026-09-10確認）

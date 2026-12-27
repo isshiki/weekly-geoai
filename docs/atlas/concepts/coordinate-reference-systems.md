@@ -2,7 +2,7 @@
 layout: default
 title: 座標参照系（CRS）と地図投影法
 category: concepts
-updated: 2026-12-09
+updated: 2026-12-27
 ---
 
 # 座標参照系（CRS）と地図投影法
@@ -101,6 +101,10 @@ EPSG:3857はメートル単位だが、表示用の座標をそのまま地表�
 
 GC Lynasのイコールアース図法対応は、人口・資源などを世界地図上で比較する際の製品例である。中央経線を東経135度にした日本付近の表示も紹介している。正積図法が保つのは面積比であり、すべての距離・形状・角度ではない。新規導入・システム更改時の提供として案内され、既存環境での対応可否は個別確認が必要である。
 
+### 遊歩道から50m以内にある公園の部分を求める
+
+まずPROJで遊歩道の線と公園の面を、対象地域に適したメートル単位の平面座標にそろえる。次にGEOSで遊歩道の両側に50mの範囲を作り、公園と重なる部分を切り出す。ここでの50mは線からの平面距離だ。入口まで実際に歩く距離を調べるには、入口の位置と通れる道も必要になる。
+
 ## 実装時のチェックリスト
 
 1. 入力と出力のCRSを識別できるか。
@@ -127,6 +131,8 @@ GC Lynasのイコールアース図法対応は、人口・資源などを世界
 参考：[TRUSTART、「任意座標系」の登記所備付地図を地図上で使える形にする整備を開始](https://prtimes.jp/main/html/rd/p/000000117.000079172.html)（2026-11-11公開本文確認、実操作・追試なし）。
 
 ## 出典
+
+- [GEOSとPROJの役割](https://blog.masahiko.info/entry/2026/12/25/113000)（2026-12-27確認。一色政彦の技術ノート。実装の再実行はしていない。）
 
 - [GeoPandas: Projections](https://geopandas.org/en/stable/docs/user_guide/projections.html)（2026-10-05確認）
 - [GeoPandas: GeoSeries.area](https://geopandas.org/en/stable/docs/reference/api/geopandas.GeoSeries.area.html)（2026-10-05確認）
