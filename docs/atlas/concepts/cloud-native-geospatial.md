@@ -2,7 +2,7 @@
 layout: default
 title: Cloud Native Geospatial
 category: concepts
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 
 # Cloud Native Geospatial
@@ -164,6 +164,12 @@ CORSはブラウザーによる別オリジンアクセスに関わる仕組み�
 
 GeoParquetに変換するだけで任意の範囲検索が速くなるわけではない。空間的な並び方や統計、読むエンジンの対応によって、除外できる行グループは変わる。bboxで得た候補と[実際の形状判定](../methods/spatial-index-selection.md)も区別する。転送量・リクエスト数・待ち時間は利用環境で測定する。
 
+### 同じPMTilesでも画像と図形で対応が違う
+
+道路の線や建物の形を配るベクタータイルと、色を付けた標高図などを画像で配るラスタータイルは、どちらもPMTilesにまとめられる。変換ソフトを選ぶときは、中身の種類ごとに読み込みと書き出しの両方を確認する。
+
+GDAL 3.14.0 beta2の変更記録ではラスター版の読み書きが加わり、GeoTIFFから途中でMBTilesを作らずに変換できる。配信用に変換した画像で元の標高値まで取得できるとは限らないので、数値解析に使う元データも残しておく。
+
 ## データの種類と利用者層
 
 2026年9月14日のPSS解説は、データ層をCOGなどの画像、Zarrの多次元配列、COPCの点群、GeoParquetやFlatGeobufのベクターとして整理している。Atlasでは点群を画像ラスタとは区別し、既存図の「データ」へ対応づける。
@@ -268,6 +274,8 @@ FlatGeobufの`ts-4.7.0`タグにある属性索引仕様は、`.fgb`本体とは
 固定タグの[package.json](https://raw.githubusercontent.com/flatgeobuf/flatgeobuf/ts-4.7.0/package.json)でTypeScript版4.7.0を、[索引仕様](https://raw.githubusercontent.com/flatgeobuf/flatgeobuf/ts-4.7.0/doc/index-sidecar.md)で上記の条件を確認した（2026-12-09）。リリースページ・APIは取得できず、公開日やAbortSignalの導入変更は未確認。形式の仕様と各言語の提供版を分けて読む。
 
 ## 出典
+
+- [MIERUNEのGDAL解説](https://zenn.dev/mierune/articles/a23e974380cfdf)、[GDAL 3.14.0 beta2の変更記録](https://github.com/OSGeo/gdal/blob/v3.14.0beta2/NEWS.md)（2026-12-29確認。ベータ版の記載を確認。手元での変換は未検証。）
 
 - [森林の植生指数の再計算](https://qiita.com/wing787/items/8025e1f0ceb078cd11c0)（2026-12-24確認。実機検証・独立集計は未実施）
 

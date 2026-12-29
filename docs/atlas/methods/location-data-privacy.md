@@ -2,7 +2,7 @@
 layout: default
 title: 位置情報データのプライバシー保護
 category: methods
-updated: 2026-12-20
+updated: 2026-12-28
 ---
 
 # 位置情報データのプライバシー保護
@@ -42,6 +42,12 @@ updated: 2026-12-20
 
 発表時点では決定全文は後日公表予定である。この認定を現在のすべてのGoogleサービスや別のデータ利用へ一般化しない。技術的に識別しにくくする措置と、収集から削除までの運用上の説明・管理は、両方を検討する必要がある。
 
+### アプリに組み込んだ部品の送信先も確認する
+
+位置情報を扱うアプリには、外部の事業者が提供する開発用部品（SDK）が組み込まれることがある。日本経済新聞の調査では、接触した海外のデータ仲介業者18社のうち4社が、アプリのSDK経由でデータを入手したと答えた。これは取材先の内訳で、全アプリの割合には換算できない。
+
+氏名がなくても、同じ端末の識別子に時刻と座標が繰り返し結び付くと移動の履歴が残る。人流データを採用するときは、集計結果の見本に加え、集計前に誰がどの粒度の記録を受け取り、いつ削除するかも確認したい。
+
 ## LBMA Japanの加工・提供・AI連携の管理
 
 LBMA Japanは2026年10月2日、デバイスロケーションデータ利活用の共通ガイドラインVer4.1.0への改定を発表した。業界の自主ルールであり、法改正そのものではない。発表はSPSIへの準拠と、同意だけに依存しない利用者への影響評価を掲げる。
@@ -75,6 +81,8 @@ Huntonの2026年6月5日の解説は、SB4の成立と、当時署名見込み�
 - [人流データの時間処理と集計定義](human-flow-time-processing.md)
 
 ## 出典
+
+- [Nikkei Asiaの位置情報調査](https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan)、[日本経済新聞の日本語版](https://vdata.nikkei.com/newsgraphics/location-data-leaks-route/)（2026-12-29確認。調査報道を参照。個別のアプリや流通経路は独自検証していない。）
 
 - [アイルランドDPC：Googleの位置情報処理に関する決定発表](https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-fines-google-eu403-million-following-inquiry-googles-processing-location)（2026-09-21公開、2026-09-23確認）
 
