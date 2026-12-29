@@ -2,7 +2,7 @@
 layout: default
 title: AIが扱いやすい地理空間開発環境
 category: methods
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 
 # AIが扱いやすい地理空間開発環境
@@ -45,6 +45,10 @@ Mapbox公式のAgent Skillsは、Web・iOS・Android・Flutterの実装、地図
 | DevKit MCP Server | スタイル管理の機能を提供する |
 
 Skillsの導入だけでAPIの認証・利用条件が不要になったり、操作が自動的に正しくなるわけではない。公式はClaude Code、Cursor、GitHub Copilot対応のVS Codeなどへの導入を案内する。今回は資料確認のみで、導入やAPI呼び出しは行っていない。
+
+### 依頼を受けたAIと計算した環境を記録する
+
+駅から徒歩10分の範囲を比べた試作では、Museが依頼を受け、別のWindows環境でClaude CodeがArcPyを動かした。同じ依頼を再現するなら、会話に加えて、どの道路データをどの設定で計算し、どの地図が返ったかを残す。資料の読み取り、地形解析、地図表示を別々のツールに任せるときも、途中の表や図形があると違いが生じた段階を追える。
 
 ## AIが選んだ場所に正しくピンを置く
 
@@ -146,6 +150,7 @@ GeoSpark（PyPI名geospark-ai）は、LLMから距離・包含・交差・座標
 
 ## 出典
 
+- [MuseとArcPyの試作](https://zenn.dev/ryonakamae/articles/muse-gis-mcp)、[再エネ立地調査の投稿](https://x.com/cnpopeye/status/2137432507763339643)、[Spatial Thoughtsの実習教材](https://courses.spatialthoughts.com/agentic-coding-geospatial.html)。投稿は公開文のみ。実行環境の再現は未実施。（2026-12-29確認）
 - [embabelを用いた地図アプリの実装](https://qiita.com/nakasho-dev/items/1d47bd1692e35fa0a8c1)（2026-12-27確認。作者の実装解説を確認。アプリの実行は未検証。）
 
 - [Making deck.gl AI-Ready: What Seven Frontier Models Taught Us About Maps](https://carto.com/blog/making-deckgl-ai-ready/)（2026-09-10確認）

@@ -2,7 +2,7 @@
 layout: default
 title: 画像からGIS情報を作る解析と検証
 category: methods
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 # 画像からGIS情報を作る解析と検証
@@ -67,6 +67,10 @@ updated: 2026-12-21
 地図画像をGISで使うときは、画像上の点と地上座標を対応付ける位置合わせと、画像の線を地物へ変換する抽出を別々に確認する。位置合わせがずれていれば、輪郭を正しくなぞっても現実の場所からずれる。
 
 2026年12月4日の公開試行では、著者がChatGPTを使って基準点からGeoTIFFを作り、赤線をGeoJSONへ変換し、QGISで重ねて見比べている。同じ背景地図の利用で改善したという目視報告であり、定量的な誤差や他の地図での再現性は示されていない。基準点とは別の地点でずれを確かめ、座標系・解像度・変換方法を記録してから分析に用いる。
+
+### PDFから地図に移したいのは線か、数値か
+
+ArcGIS Pro 3.7では、スキャン図面の線や塗りつぶしを画素の値で選び、線や面に変換できる。文字や枠線まで拾っていないか原図に重ねて見る。一方、地盤調査の柱状図で欲しいのが「どの深さにどんな土があるか」なら、文書解析で深度と土質を対にして取り出す。調査地点に結び付ける前に、元の表で上下の層を取り違えていないか確かめる。外部の言語モデルに文書を送れるかも確認する。
 
 ## 似た画像の多数決と比べる
 
@@ -178,6 +182,7 @@ Seoul World Model 2は、実在都市の地形・建物などからカメラの�
 
 ## 出典
 
+- [ESRIジャパン・線と面の抽出](https://blog.esrij.com/archives/74054)、[柱状図の文書解析](https://blog.esrij.com/archives/74024)。解説例を確認、未実行。（2026-12-29確認）
 - [kenkenvw氏の定植月推定（2026-12-20）](https://qiita.com/kenkenvw/items/788a8ab0a2b964b8cb1f)（2026-12-21本文確認）
 
 - [From Imagery to Information: Image Analysis Across ArcGIS](https://www.esri.com/arcgis-blog/products/arcgis/imagery/from-imagery-to-information-image-analysis-across-arcgis)（2026-10-06再確認）

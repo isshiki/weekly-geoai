@@ -2,7 +2,7 @@
 layout: default
 title: GeoLibre
 category: tools
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # GeoLibre
@@ -24,6 +24,10 @@ GeoLibreは、地理空間データの可視化、取得、編集、分析を扱
 3.8.0までの確認では、複数エンジンによる地図表示、屋内・BIM、点群・画像解析、AI・Pythonからの操作、分析手順の再利用を扱う。Web版または対応OSのアプリを用意し、外部データやAIサービスに必要な認証を個別に設定する。下の説明は機能別、年表は導入時期別に読む。
 
 建物の外観を再現したい場合は、CityGML 3.0の建物形状と壁面などに貼る画像をまとめたZIPを読み込める。座標系を選ぶときは、地球儀に表示した適用範囲に対象地域が入るかを確認できる。
+
+### 共有表を更新して地図に反映する
+
+GeoLibreでは、リンクを知る全員が閲覧できるGoogleスプレッドシートを、座標があれば点、なければ表として取り込める。例えば公開イベントの会場一覧を定期的に読み直すときは、追加した会場が点として現れるかを確認する。リンクを渡す前に、連絡先など公開できない列を除いた配布用の表を用意する。
 
 ## 地球儀・共有地図とチャット内プレビュー
 
@@ -59,6 +63,7 @@ v3.12.0では全内蔵プラグインがCesiumの3D地球儀で動くように�
 
 | バージョン・公式出典 | 公開日（UTC） | 変わったこと・使いどころ | 状態・更新時の注意 |
 | --- | --- | --- | --- |
+| [v3.16.0](https://github.com/opengeos/GeoLibre/releases/tag/v3.16.0) | 2026-12-28 | 共有Googleシートの定期読み込み、似た地物の検索、経路動画の視点追加 | リンク共有範囲に注意。2026-12-29公式確認、未実行 |
 | [v3.15.0](https://github.com/opengeos/GeoLibre/releases/tag/v3.15.0) | 2026-12-21 | 3D機体による飛行経路の再生、可視範囲解析に使う標高データの選択、オフライン保存、共同編集の競合解決 | 2026-12-22公式本文・公開日時確認、実行未検証 |
 | [v3.14.0](https://github.com/opengeos/GeoLibre/releases/tag/v3.14.0) | 2026-12-14 | CityGML 3.0、テクスチャ付きZIP、座標系の適用範囲表示、GPUでの植生指数計算、ダッシュボードの連動 | 2026-12-15公式本文・公開日時確認、実行未検証 |
 | [v3.13.0](https://github.com/opengeos/GeoLibre/releases/tag/v3.13.0) | 2026-12-06 | CityJSON・CityGML、入力に連動する分析レイヤー、Python CLIによる出力・差分検証 | 対応形式と描画できない部分を確認。2026-12-07公式本文・日時確認、未実行 |
@@ -200,6 +205,7 @@ v3.6.1のMCPでは、開いたデスクトップ地図の視点移動、マー�
 
 ## 出典
 
+- [GeoLibre 3.16.0](https://github.com/opengeos/GeoLibre/releases/tag/v3.16.0)。公式本文・公開日時を確認。同期と動画出力は未実行。（2026-12-29確認）
 - [@geolibre/map README](https://github.com/opengeos/GeoLibre/blob/main/packages/map/README.md)（2026-09-17確認）
 - [npmレジストリのパッケージ情報](https://registry.npmjs.org/@geolibre/map)（2026-09-17確認）
 - [@geolibre/map](https://www.npmjs.com/package/@geolibre/map)（共有URL。2026-09-17時点で紹介画面の取得は未了）

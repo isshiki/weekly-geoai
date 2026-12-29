@@ -2,12 +2,16 @@
 layout: default
 title: オープンな基盤地図データと共同整備
 category: data
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 # オープンな基盤地図データと共同整備
 
 建物・道路・施設・住所などの基礎データを共通基盤として整備し、その上に業務固有の情報を重ねる考え方である。Overture Maps FoundationのWill Mortensonは2026年9月24日の論考で、行政と企業が基盤データを共同で整備・利用するよう提案した。
+
+## 地理院地図で見える建物を一棟ずつ選びたいとき
+
+国土地理院の電子国土基本図のうち「地図情報」から、見るための標準地図や、位置の基準になる基盤地図情報の基本項目が作られる。地理院地図で標準地図の画像を拡大しても、建物を一棟ずつ選ぶことはできない。建物の形を使うときは、基盤地図情報ダウンロードサービスで「基本項目」の「建築物の外周線」を探す。
 
 ## 論考が挙げる論点
 
@@ -70,6 +74,7 @@ OpenStreetMapは、店を持つ人も店名・営業時間・入口などの事�
 
 ## 出典
 
+- [一色政彦・電子国土基本図と基盤地図情報](https://blog.masahiko.info/entry/2026/12/29/113000)。記事の提供関係を確認。実データの取得は未実施。（2026-12-29確認）
 - [OpenMapTrust初版（arXiv）](https://arxiv.org/abs/2612.40468v1)（2026-12-27確認。プレプリントの要旨を確認。実験の再現はしていない。）
 
 - [Overture：Rethinking the Foundation: Why Geospatial Innovation Demands a New Playbook](https://overturemaps.org/blog/2026/rethinking-the-foundation-why-geospatial-innovation-demands-a-new-playbook/)（2026-09-24公開、2026-09-25確認）

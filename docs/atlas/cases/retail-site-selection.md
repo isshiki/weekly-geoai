@@ -2,7 +2,7 @@
 layout: default
 title: 小売出店候補地のロケーションインテリジェンス
 category: cases
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 小売出店候補地のロケーションインテリジェンス
@@ -61,6 +61,12 @@ ArcGIS Business Analyst Proの2026年11月更新には、Huffモデルで店舗�
 Huffモデルの「魅力度」は自然に決まる値ではなく、分析者が選ぶ指標である。Esriのオタワの美容室の例では、扱うブランド数の指数を0.25、0.5、0.75と変えると、品ぞろえの多い店の商圏が広がる。口コミの平均評価を使うと同じ店でも境界が変わる。
 
 この例はモデルの感度を示すもので、どの設定が実際の来店を最もよく説明するかを実証した結果ではない。何を魅力とみなしたか、距離の測り方と指数を結果に添え、可能なら顧客データで妥当性を確かめる。
+
+### 競合店が近い場所に絞ると何が残るか
+
+米国のコンビニ2社を全国で比べると、出店地域の違いも数字に表れる。Placer.aiが相手チェーンの店から約3.2km以内の店舗に絞ると、来店元地域の世帯年収の中央値は近づいた。それでも平日の来店のうち午前6時から正午までの割合はWawaが33.3％、Sheetzが28.4％だった。これは時間帯の構成比で、朝の来店人数や売上の大小は分からない。
+
+新店候補にはまだ来店実績がない。周辺店の延べ訪問回数には同じ人の再訪も含まれる。カインズの事例では、競合を含めて推計したシェアを既存の会員の居住地と照合した。推計と現場の感覚がずれる場所では、川を渡る橋の位置や渋滞する道を担当者と地図で確かめたい。
 
 ## 比較の設計 { #design }
 
@@ -365,6 +371,7 @@ MasterScape AIは人口密度や交通の便、所得などを重み付けして
 
 ## 出典
 
+- [Placer.ai・WawaとSheetz](https://www.placer.ai/anchor/articles/wawa-vs-sheetz-what-happens-when-the-rivals-move-next-store)、[New Space Economy・新店候補の評価](https://newspaceeconomy.ca/2026/12/28/commercial-gnss-44-retail-location-intelligence/)、[技研商事インターナショナル・カインズ](https://prtimes.com/main/html/rd/p/000000079.000098428.html)。各社の集計と事例。売上への効果は未検証。（2026-12-29確認）
 - [CRE Dailyの米国出閉店集計](https://www.credaily.com/briefs/store-openings-outpace-closures-by-1240-stores-in-2026/)、[国内SCの規模と業態](https://diamond-rm.net/store/567649/)、[米国記事の転載](https://finance.yahoo.com/real-estate/articles/store-openings-outpace-closures-1-172110435.html)（2026-12-29確認。米国の発表件数と日本の施設別集計は単位が異なる。）
 
 - [Master ConceptのMasterScape AI](https://masterconcept.ai/zh-hant/solutions/masterscape-ai/)、[流通ニュースのSC開業・除外集計](https://www.ryutsuu.biz/store/s121812.html)、[日本ショッピングセンター協会の発表](https://www.jcsc.or.jp/cat_notice/p_20261218_115599)（2026-12-27確認。製品説明と年末見込み。採点の検証は利用上の提案。）

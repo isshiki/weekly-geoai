@@ -2,7 +2,7 @@
 layout: default
 title: POIオープンデータの比較と地域特徴量
 category: data
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 # POIオープンデータの比較と地域特徴量
@@ -90,6 +90,10 @@ Scientific Dataの「An openly available OpenStreetMap-to-Foursquare category be
 | 近い位置に同名の2レコード | 同一施設かを確認する候補がある | 必ず重複であり、一方を消してよい |
 
 欠損を0へ置き換えると、「不明」が「存在しない」に変わる場合がある。集計に含めた件数と除外した件数、その理由を分けて示す。記録のまとめ方は[データの来歴](geospatial-record-provenance.md#result-note)を参照する。
+
+### 店の一覧と訪問データを別々に試す
+
+「競合店がどこにあるか」は店名と位置で調べられる。「どこから人が来るか」には来店元を推計できる別の情報が要る。製品一覧で両方に印が付いていても、同じ地域・期間で使えるとは限らない。よく知る商店街を一つ選び、店舗の抜け、訪問を集計できる店舗の範囲、結果を持ち出せる形式を順に確認する。
 
 ## 地域の特徴として使う
 
@@ -231,6 +235,7 @@ EsriのArcGIS Placesは170カ国以上を対象とするが、2026年11月更新
 
 ## 出典
 
+- [Busynessprofile・Foursquare](https://busynessprofile.com/best/products/foursquare-location/)、[ReVerbの提供元一覧](https://reverbico.com/blog/best-poi-and-location-data-providers/)、[iTechGuidesの製品比較](https://www.itechguides.com/best/location-intelligence-software/)。選定の参考資料。契約条件・掲載順位・精度は未検証。（2026-12-29確認）
 - [Open Places APIの12月版比較（2026-12-17）](https://openplacesapi.com/blog/overture-release-digest-december-2026)、[Overture公式リリースノート](https://docs.overturemaps.org/blog/2026/12/16/release-notes/)（2026-12-21本文確認）
 
 - [POIオープンデータを比較する：Foursquare・Overture・OpenStreetMap — 一色政彦の技術ノート](https://blog.masahiko.info/entry/2026/09/24/144544)（2026-09-24確認）

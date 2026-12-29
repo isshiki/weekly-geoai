@@ -2,7 +2,7 @@
 layout: default
 title: 空間分析への埋め込みの組み込み
 category: methods
-updated: 2026-12-12
+updated: 2026-12-29
 ---
 
 # 空間分析への埋め込みの組み込み
@@ -259,6 +259,8 @@ PinMixは、高解像度画像を手掛かりに、AlphaEarthとDINOv3の特徴�
 
 比較した夏冬の画像は各1日の午前の観測で、季節平均ではない。建物の用途図は2015年、画像と埋め込みは2024年で時点もずれる。PCAの色は温度や土地利用の分類凡例ではなく、似た色を特定の用途へ読み替える前に、観測の細かさ・時点・対象範囲をそろえる必要がある。[厳網林氏の分析](https://note.com/geoai/n/nec66fbf0613a)（12月11日公開、2026-12-13本文確認。解析再現は未実施）。
 
+藤沢市の遠藤周辺では、小出川沿いの水色の帯が谷底低地にも水田にも重なった。色が地形と土地利用のどちらを反映したのかを調べるには、水田のない谷底でも同じ色になるかを見たい。土地条件図と照合できたのは対象面積の67.9％で、残りは一致・不一致のどちらにも数えられない。
+
 ## 次に読む
 
 - [GeoAIの手法選択](../concepts/geoai-overview.md#choose-method)：画像抽出や操作支援との役割の違いを読む。
@@ -267,6 +269,7 @@ PinMixは、高解像度画像を手掛かりに、AlphaEarthとDINOv3の特徴�
 
 ## 出典
 
+- [厳網林・藤沢の谷と台地](https://note.com/geoai/n/n5b5cafe66560)。記事の照合範囲を確認。水田の有無を分けた比較は検証案。（2026-12-29確認）
 - [Including Embeddings in Your Spatial Analysis Workflows](https://www.esri.com/arcgis-blog/products/arcgis-pro/geoai/including-embeddings-in-your-spatial-analysis-workflows)（[1]。2026-10-06再確認）
 - [Google: Satellite Embedding V1](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL)（[2]。2026-10-06確認。データ取得・モデル実行は未実施）
 - [scikit-learn: cosine_similarity](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.pairwise.cosine_similarity.html)（[3]。定義を2026-10-06確認）
